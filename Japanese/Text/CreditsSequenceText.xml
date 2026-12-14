@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableList
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+	<!-- Created with the Gal Civ 3 Editor -->
+	<!-- CreditsSequenceText.XML -->
+	<StringTable>
+		<Label>EndGameCredits_256_Text</Label>
+		<String>Galactic Civilizations IV[BR](c) 2024 Stardock Entertainment</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_8_Text</Label>
+		<String>[ICON=Bullet] Lead Designer [ICON=Bullet][BR]Bradley Wardell[BR][BR][ICON=Bullet] Director of Production [ICON=Bullet][BR]Patrick Shaw</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_9_Text</Label>
+		<String>[ICON=Bullet] Producers [ICON=Bullet][BR]Chad Farris[BR]Brooke Raths[BR][BR][ICON=Bullet] Associate Producer [ICON=Bullet][BR]Mikayla Miklasz[BR][BR][ICON=Bullet] Additional Production [ICON=Bullet][BR]Jerry Cortez [BR]Joe Ezell[BR]Chad LaForce</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_10_Text</Label>
+		<String>[ICON=Bullet] Lead Engineer [ICON=Bullet][BR]Cari Kelly[BR][BR][ICON=Bullet] Senior Engineers [ICON=Bullet][BR]Jesse Brindle[BR]Paul Graff[BR]Nathan Hanish</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_11_Text</Label>
+		<String>[ICON=Bullet] Engineers [ICON=Bullet][BR]Jason Balazovich[BR]Maxwell DeDona[BR]Henry Lin[BR]Jacob Marks[BR]Christopher McLaughlin[BR]Joshua Shlemmer[BR]Sarah Trombley[BR]Alexander Wardell[BR]Brad Wardell[BR][BR][ICON=Bullet] Additional Engineering [ICON=Bullet][BR]Charles Lentz[BR]Stephen Spangler</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_13_Text</Label>
+		<String>[ICON=Bullet] Designers [ICON=Bullet][BR]William Erdman[BR]Zachary Fleming[BR]Kano Magpuri[BR]Brad Wardell[BR][BR][ICON=Bullet] Additional Design [ICON=Bullet][BR] Derek Paxton[BR]Oph Rider[BR][BR] [ICON=Bullet] Ship Designers [ICON=Bullet][BR]Rand Johnson[BR]Terry Boyd</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_14_Text</Label>
+		<String>[ICON=Bullet] Artists [ICON=Bullet][BR]Paul Boyer[BR]Jared Harris[BR][BR][ICON=Bullet] Additional Art [ICON=Bullet][BR]Simon Iversen[BR]Jue Li[BR][BR][ICON=Bullet] Cinematics [ICON=Bullet][BR]Chaminda Nissanka[BR]Cristian Scubli[BR]John Seru[BR][BR][ICON=Bullet] Animation [ICON=Bullet][BR]Paul Krause</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_15_Text</Label>
+		<String>[ICON=Bullet] Writing [ICON=Bullet][BR]Chris Bucholz[BR]William Erdman[BR]Brad Wardell[BR][BR][ICON=Bullet] Copy Editing [ICON=Bullet][BR]John Walker</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_16_Text</Label>
+		<String>[ICON=Bullet] Music [ICON=Bullet][BR]Sean Beeson[BR]Mason Fisher[BR]Rebecca House[BR]Riku Nuottajarvi[BR]Dan Nicholson[BR][BR][ICON=Bullet] Lyrics [ICON=Bullet][BR]Rebecca House</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_17_Text</Label>
+		<String>[ICON=Bullet] Marketing/PR [ICON=Bullet][BR]Hamayel Ali[BR]Kristy Eason[BR]Benjamin Kirkman-Halford[BR]Jillian Santos[BR]Kathleen Spangler[BR][BR][ICON=Bullet] Community Management [ICON=Bullet][BR]Hamayel Ali[BR]Henry Pailing[BR]Yaroslav Zabello</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_18_Text</Label>
+		<String>[ICON=Bullet] Director of Live Services [ICON=Bullet][BR]Ron Burke[BR][BR][ICON=Bullet] Live Services Engineers [ICON=Bullet][BR]Pat Ford[BR]Matthew Gray</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_19_Text</Label>
+		<String>[ICON=Bullet] Biz [ICON=Bullet][BR]Brian Clair[BR]Chris Kowal[BR]Max Perlmuter[BR]Kevin Perry[BR][BR][ICON=Bullet] Quality Assurance/Support [ICON=Bullet][BR]Ken Janeczko[BR]Ryan Milford[BR]Jeff Sanders[BR]Devin Swanner</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_20_Text</Label>
+		<String>
+			[ICON=Bullet] Special Thanks [ICON=Bullet]
+			[BR](eXplorminate) Rob, admiralWillyWilber, aerez4546 [BR]Airmaster, Avsari, Basilisk83 [BR]Battlemode, Caboose Corsair, Caden [BR]CivHunter, Commander4XDahrkstar, CoreyLoses [BR]Creature of Existence, CryptKeeper, Dalo Lorn, [BR]Dan Lapine, DivineWrathDraver7, Dlapine [BR]Draver, Dray Prescot, DrYazman [BR]DwayneC, Eric Clark, FlameScreen [BR]FrogGamer, GalamSabag, GGrad [BR]ghost88, Ghost99, Go4Celerity [BR]GoaFan77, Greg Lafrenz, gypsy2299 [BR]Halicide, Hanakocz, Illauna [BR]John Garth, jvdoug, Larsenex [BR]Michael Brandeberry, Michael 'Pbhead' Kidd, N1Starfighter71854 [BR]Old-Spider, Outis, PaulLauch [BR]Phil 'Kodiak' Cowin, PubliusNV, Red Earth [BR]Red Phoenix, RedPhoenix, Reilly Reese [BR]Scifi1950, Scott 'Seilore' Hesse, SpellSage [BR]StrawPaladin, Sulley1, Syclones [BR]Syconess, Sypralogi, Sypralogi "rose" [BR]tid242, Tyrantosaurex, Viper377 [BR]wisi2k, Xandrette, Zabik2
+		</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_55_Text</Label>
+		<String>Third-Party Content License Credits[BR][BR]StackWalker[BR]Copyright (c) 2005-2023, Jochen Kalmbach[BR]All rights reserved.[BR][BR]Uses Bink Video. Copyright (c) 1997-2023 by Epic Games Tools LLC.</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_56_Text</Label>
+		<String>
+			Third-Party Content License Credits[BR][BR]Uses Miles Sound System. Copyright (c) 1991-2023 by Epic Games Tools LLC.[BR][BR]Bank Gothic is a trademark of MyFonts and may be registered in certain jurisdictions.[BR][BR] Bai Jamjuree, Orbitron, Noto Sans are used under the Open Font License. [BR][BR]
+			Portions of this software are copyright (c) 2023 The FreeType Project (www.freetype.org).[BR]All rights reserved.
+		</String>
+	</StringTable>
+	<StringTable>
+		<Label>EndGameCredits_57_Text</Label>
+		<String>Galactic Civilizations is a registered trademark of Stardock Entertainment. All rights reserved.</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>WarlordsEndGameCredits_0_Text</Label>
+		<String>Galactic Civilizations IV: Warlords</String>
+	</StringTable>
+	<StringTable>
+		<Label>WarlordsEndGameCredits_1_Text</Label>
+		<String>[ICON=Bullet] Lead Designer [ICON=Bullet][BR]Bradley Wardell[BR][BR][ICON=Bullet] Director of Production [ICON=Bullet][BR]Patrick Shaw</String>
+	</StringTable>
+	<StringTable>
+		<Label>WarlordsEndGameCredits_2_Text</Label>
+		<String>[ICON=Bullet] Producer [ICON=Bullet][BR]Brooke Raths[BR][BR][ICON=Bullet] Associate Producer [ICON=Bullet][BR]Mikayla Miklasz</String>
+	</StringTable>
+	<StringTable>
+		<Label>WarlordsEndGameCredits_3_Text</Label>
+		<String>[ICON=Bullet] Lead Engineer [ICON=Bullet][BR]Cari Kelly[BR][BR][ICON=Bullet] Senior Engineers [ICON=Bullet][BR]Jesse Brindle[BR]Nathan Hanish</String>
+	</StringTable>
+	<StringTable>
+		<Label>WarlordsEndGameCredits_4_Text</Label>
+		<String>[ICON=Bullet] Engineers [ICON=Bullet][BR]Henry Lin[BR]Sarah Trombley[BR]Alexander Wardell</String>
+	</StringTable>
+	<StringTable>
+		<Label>WarlordsEndGameCredits_5_Text</Label>
+		<String>[ICON=Bullet] Designers [ICON=Bullet][BR]William Erdman[BR]Kano Magpuri</String>
+	</StringTable>
+	<StringTable>
+		<Label>WarlordsEndGameCredits_7_Text</Label>
+		<String>[ICON=Bullet] Writing [ICON=Bullet][BR]William Erdman</String>
+	</StringTable>
+	<StringTable>
+		<Label>WarlordsEndGameCredits_9_Text</Label>
+		<String>[ICON=Bullet] Marketing [ICON=Bullet][BR]Hamayel Ali[BR]Benjamin Kirkman-Halford[BR]Jillian Santos[BR]Kathleen Spangler[BR][BR][ICON=Bullet] Community Management [ICON=Bullet][BR]Hamayel Ali</String>
+	</StringTable>
+	<StringTable>
+		<Label>WarlordsEndGameCredits_10_Text</Label>
+		<String>[ICON=Bullet] Live Services Engineers [ICON=Bullet][BR]Pat Ford[BR]Matthew Gray</String>
+	</StringTable>
+	<StringTable>
+		<Label>WarlordsEndGameCredits_11_Text</Label>
+		<String>[ICON=Bullet] Biz [ICON=Bullet][BR]Brian Clair[BR]Chris Kowal[BR]Max Perlmuter[BR]Kevin Perry[BR][BR][ICON=Bullet] Quality Assurance/Support [ICON=Bullet][BR]Ken Janeczko[BR]Ryan Milford[BR]Jeff Sanders[BR]Devin Swanner</String>
+	</StringTable>
+	<StringTable>
+		<Label>WarlordsEndGameCredits_12_Text</Label>
+		<String>
+			[ICON=Bullet] Special Thanks [ICON=Bullet]
+			[BR](eXplorminate) Rob, admiralWillyWilber, aerez4546 [BR]Airmaster, Avsari, Basilisk83 [BR]Battlemode, Caboose Corsair, Caden [BR]CivHunter, Commander4XDahrkstar, CoreyLoses [BR]Creature of Existence, CryptKeeper, Dalo Lorn, [BR]Dan Lapine, DivineWrathDraver7, Dlapine [BR]Draver, Dray Prescot, DrYazman [BR]DwayneC, Eric Clark, FlameScreen [BR]FrogGamer, GalamSabag, GGrad [BR]ghost88, Ghost99, Go4Celerity [BR]GoaFan77, Greg Lafrenz, gypsy2299 [BR]Halicide, Hanakocz, Illauna [BR]John Garth, jvdoug, Larsenex [BR]Michael Brandeberry, Michael 'Pbhead' Kidd, N1Starfighter71854 [BR]Old-Spider, Outis, PaulLauch [BR]Phil 'Kodiak' Cowin, PubliusNV, Red Earth [BR]Red Phoenix, RedPhoenix, Reilly Reese [BR]Scifi1950, Scott 'Seilore' Hesse, SpellSage [BR]StrawPaladin, Sulley1, Syclones [BR]Syconess, Sypralogi, Sypralogi "rose" [BR]tid242, Tyrantosaurex, Viper377 [BR]wisi2k, Xandrette, Zabik2
+		</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>MegaEndGameCredits_0_Text</Label>
+		<String>Galactic Civilizations IV: Megastructures</String>
+	</StringTable>
+	<StringTable>
+		<Label>MegaEndGameCredits_1_Text</Label>
+		<String>[ICON=Bullet] Lead Designer [ICON=Bullet][BR]Bradley Wardell[BR][BR][ICON=Bullet] Director of Production [ICON=Bullet][BR]Patrick Shaw</String>
+	</StringTable>
+	<StringTable>
+		<Label>MegaEndGameCredits_2_Text</Label>
+		<String>[ICON=Bullet] Designers [ICON=Bullet][BR]William Erdman[BR]Kano Magpuri[BR]Oph Rider</String>
+	</StringTable>
+	<StringTable>
+		<Label>MegaEndGameCredits_3_Text</Label>
+		<String>[ICON=Bullet] Lead Producer [ICON=Bullet][BR]Brooke Raths[BR][BR][ICON=Bullet] Associate Producer [ICON=Bullet][BR]Jerry Cortez[BR]Mikayla Miklasz</String>
+	</StringTable>
+	<StringTable>
+		<Label>MegaEndGameCredits_4_Text</Label>
+		<String>[ICON=Bullet] Senior Engineers [ICON=Bullet][BR]Jesse Brindle[BR][BR][ICON=Bullet] Engineers [ICON=Bullet][BR]Henry Lin[BR]Alexander Wardell</String>
+	</StringTable>
+	<StringTable>
+		<Label>MegaEndGameCredits_5_Text</Label>
+		<String>[ICON=Bullet] Art [ICON=Bullet][BR]Paul Boyer</String>
+	</StringTable>
+	<StringTable>
+		<Label>MegaEndGameCredits_6_Text</Label>
+		<String>[ICON=Bullet] Marketing/PR [ICON=Bullet][BR]Hamayel Ali[BR]Benjamin Kirkman-Halford[BR]Jillian Santos[BR]Kathleen Spangler[BR][BR][ICON=Bullet] Community Management [ICON=Bullet][BR]Hamayel Ali[BR]Yaroslav Zabello</String>
+	</StringTable>
+	<StringTable>
+		<Label>MegaEndGameCredits_7_Text</Label>
+		<String>[ICON=Bullet] Live Services Engineers [ICON=Bullet][BR]Pat Ford[BR]Matthew Gray</String>
+	</StringTable>
+	<StringTable>
+		<Label>MegaEndGameCredits_8_Text</Label>
+		<String>[ICON=Bullet] Biz [ICON=Bullet][BR]Brian Clair[BR]Chris Kowal[BR]Kevin Perry[BR][BR][ICON=Bullet] Quality Assurance/Support [ICON=Bullet][BR]Ken Janeczko[BR]Ryan Milford[BR]Jeff Sanders[BR]Devin Swanner</String>
+	</StringTable>
+	<StringTable>
+		<Label>MegaEndGameCredits_9_Text</Label>
+		<String>
+			[ICON=Bullet] Special Thanks [ICON=Bullet]
+			[BR](eXplorminate) Rob, admiralWillyWilber, aerez4546 [BR]Airmaster, Avsari, Basilisk83 [BR]Battlemode, Caboose Corsair, Caden [BR]CivHunter, Commander4XDahrkstar, CoreyLoses [BR]Creature of Existence, CryptKeeper, Dalo Lorn, [BR]Dan Lapine, DivineWrathDraver7, Dlapine [BR]Draver, Dray Prescot, DrYazman [BR]DwayneC, Eric Clark, FlameScreen [BR]FrogGamer, GalamSabag, GGrad [BR]ghost88, Ghost99, Go4Celerity [BR]GoaFan77, Greg Lafrenz, gypsy2299 [BR]Halicide, Hanakocz, Illauna [BR]John Garth, jvdoug, Larsenex [BR]Michael Brandeberry, Michael 'Pbhead' Kidd, N1Starfighter71854 [BR]Old-Spider, Outis, PaulLauch [BR]Phil 'Kodiak' Cowin, PubliusNV, Red Earth [BR]Red Phoenix, RedPhoenix, Reilly Reese [BR]Scifi1950, Scott 'Seilore' Hesse, SpellSage [BR]StrawPaladin, Sulley1, Syclones [BR]Syconess, Sypralogi, Sypralogi "rose" [BR]tid242, Tyrantosaurex, Viper377 [BR]wisi2k, Xandrette, Zabik2
+		</String>
+	</StringTable>
+
+	<StringTable>
+		<Label>EndGameCredits_Empty_Text</Label>
+		<String> </String>
+	</StringTable>
+
+</StringTableList>

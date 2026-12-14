@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StringTableList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+  <StringTable>
+    <Label>NormalNebula_Name</Label>
+    <String>星雲[BR]-75% 移動力</String>
+  </StringTable>
+  <StringTable>
+    <Label>NormalStorm_Name</Label>
+    <String>粉塵雲[BR]-100% 防衛システム</String>
+  </StringTable>
+  <StringTable>
+    <Label>GasStorm_Name</Label>
+    <String>ガス雲[BR]-25% 戦術移動力[BR]-50% 移動力[BR]-センサー範囲減少
+    </String>
+  </StringTable>
+  <StringTable>
+    <Label>RadiationStorm_Name</Label>
+    <String>放射線嵐[BR]-25% HP[BR]-50% 移動力[BR]-センサー範囲減少</String>
+  </StringTable>
+</StringTableList>

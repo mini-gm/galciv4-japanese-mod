@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FlavorTextDefs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+  <!---->
+  <FlavorTextDef>
+    <InternalName>Nyx_StartOfGame</InternalName>
+    <FlavorTextOption>
+      <StringKey>Nyx_StartOfGame_Intro_Text</StringKey>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+
+ <FlavorTextDef>
+    <InternalName>Conversation_Nyx_MeetIconians</InternalName>
+    <FlavorTextOption>
+      <StringKey>Conversation_MeetTheIconians_Text</StringKey>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+
+  <FlavorTextDef>
+    <InternalName>FIRST_CONTACT_MAIN</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>FACTION_ICONIAN_CAMPAIGN</SpeakerFaction>
+      </Requirements>
+      <StringKey>FIRST_CONTACT_ICONAN_SPEAKINGTOUS</StringKey>
+      <PreferenceWeight>100000</PreferenceWeight>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>FIRST_CONTACT_RESPONSE_PEACEFUL</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+        <SpeakerFaction>FACTION_ICONIAN_CAMPAIGN</SpeakerFaction>
+      </Requirements>
+      <StringKey>FIRST_CONTACT_ICONAN_SPEAKINGTOTHEM</StringKey>
+      <PreferenceWeight>10000</PreferenceWeight>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  
+
+
+</FlavorTextDefs>

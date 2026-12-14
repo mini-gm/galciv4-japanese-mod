@@ -1,0 +1,22 @@
+<StringTableList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+  <StringTable>
+    <Label>CustomFaction_DisallowedForSynthetic_Tooltip</Label>
+    <String>合成種族と互換性がありません。</String>
+  </StringTable>
+  <StringTable>
+    <Label>ActionRequired</Label>
+    <String>アクションが必要</String>
+  </StringTable>
+  <StringTable>
+    <Label>AssignGovernor_Shipyard</Label>
+    <String>この造船所で生産を再開するには、[BR]{PLANETNAME}に[BR]統治者を割り当ててください。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Shipyard_NoSponsor</Label>
+    <String>この造船所は支援されていないため[BR]近くのコロニーに統治者を任命[BR]しないと生産を再開できません。</String>
+  </StringTable>
+  <StringTable>
+    <Label>Error_SaveFailed_OutOfMemory</Label>
+    <String>メモリが不足しているため、[BR]ゲームを保存できませんでした。[BR]他のプログラムを閉じて、[BR]もう一度保存してください。</String>
+  </StringTable>
+</StringTableList>

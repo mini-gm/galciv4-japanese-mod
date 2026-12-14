@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableList
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+    <StringTable>
+        <Label>REFINE_LOYALTY_Intro</Label>
+        <String>忠誠心とは、[BR]リーダーのあなたに対する評価です。[BR]統治者の忠誠心は、[BR]市民の支持率を変化させます。</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_LOYALTY_ApprovalOnColony_Format</Label>
+        <String>現在の効果: 約%s%d%% 支持率(%sの市民)</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_LOYALTY_ApprovalAsGovernor_Format</Label>
+        <String>この忠誠心で統治者を務めた場合: 約%s%d%% 市民の支持率</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_LOYALTY_CurveHeading</Label>
+        <String>忠誠心ごとの統治者による支持率[BR](以下の値の間で補間):</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_LOYALTY_CurvePoint_Format</Label>
+        <String>忠誠心 %s: 市民の支持率 %s%%</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_LOYALTY_ThresholdHeading</Label>
+        <String>忠誠心のしきい値:</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_LOYALTY_LeaderThreshold_Format</Label>
+        <String>%s未満: リーダーと外交官が任務を辞任する場合があります。</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_LOYALTY_CommanderThreshold_Format</Label>
+        <String>%s未満: コマンダーが海賊になる場合があります。</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_LOYALTY_VassalThreshold_Format</Label>
+        <String>%s未満: 権力が過剰拡大している間、[BR]帝国の従属惑星の統治者が反乱を起こす恐れがあります。</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_LOYALTY_VassalChance_Format</Label>
+        <String>毎ターンの反乱確率: 忠誠心が%sを下回る1ポイントごとに1%%(最低1%%)、最大%s%%。</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_LOYALTY_VassalRebellionEnds_Format</Label>
+        <String>忠誠心が%s以上に戻ると、反乱は終結します。</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_PEDIA_Approval_Title</Label>
+        <String>支持率の仕組み</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_PEDIA_Approval_Text</Label>
+        <String>支持率は、コロニーの製造と研究に乗算されます。[BR]例えば支持率50%なら、[BR]それらの出力は半分になります。市民の支持率は[BR]通常96%が上限で、圧倒的な支持があるときだけ[BR]100%に達します。食料の出力には[BR]支持率は乗算されません。成長曲線は、[BR]支持率50%で成長補正なし、[BR]100%に向けて+50%まで上昇し、[BR]0%で-99%まで低下します。抵抗力の曲線は、[BR]支持率100%に向けて+30%まで上昇し、[BR]0%で-99%まで低下します。現在の補正値は、[BR]コロニーのステータスの内訳で確認してください。</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_PEDIA_Adjacency_Title</Label>
+        <String>隣接とレベル</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_PEDIA_Adjacency_Text</Label>
+        <String>施設は、隣接するタイルの一致するボーナスから[BR]レベルを得ます。隣接する各発生源では、[BR]一致するプラスのボーナスを[BR]全て加算するのではなく、[BR]最も大きいものだけが適用されます。[BR]一致するペナルティのうち最も大きいものも、[BR]その寄与を減らします。施設、タイルの特徴、[BR]市民からの寄与は、[BR]隣接する6方向の分が合計されます。[BR]地区のアップグレード・プロジェクトは、[BR]それぞれ対応する地区タイプに[BR]+1 レベルを加えます。レベルは施設ごとの[BR]レベルボーナスに従って施設を強化するので、[BR]場所を選ぶ前に[BR]施設のプレビューを確認してください。</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_PEDIA_Citizens_Title</Label>
+        <String>市民とステータス</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_PEDIA_Citizens_Text</Label>
+        <String>市民の5つのステータスは、知性、社交、勤勉、[BR]決意、期待です。知性は科学者の研究を、[BR]勤勉は労働者の製造と農家の食料を左右し、[BR]社交はほとんどの市民でクレジットと影響力を[BR](セレブなら支持率も)増やします。期待は、[BR]市民が満足するために[BR]必要な支援の量に影響します。ほとんどの市民は[BR]自身の決意を惑星の防衛HPに加え、[BR]兵士は決意の2倍を加えます。[BR]惑星の防衛HPの合計は500が上限です。[BR]市民がどのステータスを使うかは[BR]職業で決まるため、専門職を割り当てるときは[BR]ステータスを比べてください。</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_PEDIA_Loyalty_Title</Label>
+        <String>リーダーと忠誠心</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_PEDIA_Loyalty_Text</Label>
+        <String>忠誠心とは、リーダーのあなたに対する評価です。[BR]統治者の忠誠心は、[BR]忠誠心のツールチップに示される[BR]値の間の曲線に従って、[BR]そのコロニーの市民の支持率を変化させます。[BR]リーダーの忠誠心の値にカーソルを合わせると、[BR]ゲームデータから読み取った[BR]現在の支持率への効果、曲線の各点、[BR]関連するしきい値を確認できます。[BR]忠誠心の低いリーダーや外交官は[BR]辞任することがあり、コマンダーは[BR]海賊になることがあります。[BR]帝国の従属惑星の統治者は、帝国の権力が[BR]過剰拡大している間、しきい値を下回ると[BR]反乱を起こすことがあります。</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_PEDIA_Control_Title</Label>
+        <String>統制力と執行命令</String>
+    </StringTable>
+    <StringTable>
+        <Label>REFINE_PEDIA_Control_Text</Label>
+        <String>統制力は、執行命令に消費する資源です。[BR]命令には統制力、クレジット、前提条件、[BR]有効な対象が必要な場合があります。[BR]表示される統制力のコストは、[BR]クールダウンとは別です。命令を発令したら、[BR]同じ命令を再び使うには[BR]その命令のクールダウン(月数)を[BR]待つ必要があります。[BR]コストは命令によって異なり、[BR]クールダウンの補正で[BR]待ち時間が変わることもあるので、[BR]命令の現在のツールチップを確認してください。[BR]クールダウンが終わっても、[BR]資源のコストやその他の条件は免除されません。</String>
+    </StringTable>
+  <StringTable>
+    <!-- %1 = effect stat display name (from StatTypeDisplayDefs; Resolve -> STATNAME_PlanetaryDefensesMaxHP) -->
+    <Label>PLANETWNDV2_REFINE_CONTRIB_TITLE</Label>
+    <String>→ %s</String>
+  </StringTable>
+  <StringTable>
+    <!-- row under a citizen's '-> Manufacturing +8%' contribution; its value is the signed per-turn estimate on this world (+1.3) -->
+    <Label>PLANETWNDV2_REFINE_CONTRIB_PERTURN_ROW</Label>
+    <String>   毎ターンの推定値</String>
+  </StringTable>
+</StringTableList>

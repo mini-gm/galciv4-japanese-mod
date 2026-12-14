@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FlavorTextDefs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Schema/FlavorText.xsd">
+
+  <FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+      <Requirements>
+      <SpeakerRaceTrait>SlaversAbility</SpeakerRaceTrait>
+      </Requirements>
+      <StringKey>GENERAL_CONVERSATION_MAIN_OptionA3F_4C2</StringKey>
+      <StringKey>GENERAL_CONVERSATION_MAIN_Option9B7_0D3</StringKey>
+      <StringKey>GENERAL_CONVERSATION_MAIN_Option1A2_FF3</StringKey>
+      <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+  </FlavorTextDef>
+  <FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_ACCEPT</InternalName>
+    <FlavorTextOption>
+      <StringKey>GENERAL_CONVERSATION_ACCEPT_CLOSE</StringKey>
+      <PreferenceWeight>50</PreferenceWeight>
+    </FlavorTextOption>
+  </FlavorTextDef>
+
+  <FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>SyntheticLife</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionSYNTH_L42</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionSYNTH_R90</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionSYNTH_D13</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+
+<!-- AmphibiousAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>AmphibiousAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionAMPH_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionAMPH_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionAMPH_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- SiliconBasedAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>SiliconBasedAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionSILI_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionSILI_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionSILI_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- AncientAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>AncientAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionANCH_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionANCH_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionANCH_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- DevoutAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>DevoutAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionDEVT_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionDEVT_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionDEVT_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- EngineersAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>EngineersAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionENGR_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionENGR_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionENGR_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- EntrepreneursAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>EntrepreneursAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionENTR_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionENTR_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionENTR_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- ParanoidAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>ParanoidAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionPANO_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionPANO_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionPANO_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- CrimelordAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>CrimelordAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionCRIM_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionCRIM_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionCRIM_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- WarProfiteersAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>WarProfiteersAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionWARP_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionWARP_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionWARP_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- WarriorsAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>WarriorsAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionWARR_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionWARR_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionWARR_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- WealthyAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>WealthyAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionWLTH_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionWLTH_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionWLTH_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+<!-- XenophobicAbility -->
+<FlavorTextDef>
+    <InternalName>GENERAL_CONVERSATION_MAIN</InternalName>
+    <FlavorTextOption>
+        <Requirements>
+            <SpeakerRaceTrait>XenophobicAbility</SpeakerRaceTrait>
+        </Requirements>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionXENO_A12</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionXENO_B34</StringKey>
+        <StringKey>GENERAL_CONVERSATION_MAIN_OptionXENO_C56</StringKey>
+        <PreferenceWeight>100</PreferenceWeight>
+    </FlavorTextOption>
+</FlavorTextDef>
+
+
+
+  
+</FlavorTextDefs>

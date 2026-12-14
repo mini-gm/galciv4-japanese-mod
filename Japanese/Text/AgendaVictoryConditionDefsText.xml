@@ -1,0 +1,48 @@
+<StringTableList
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_None_Name</Label>
+        <String>協議なし</String>
+    </StringTable>
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_None_Desc</Label>
+        <String>特に目標はありません。</String>
+    </StringTable>
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_DefeatRandomAIPlayer_Name</Label>
+        <String>ランダムなAIプレイヤーを打倒</String>
+    </StringTable>
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_DefeatRandomAIPlayer_Desc</Label>
+        <String>別のセクターから開始したランダムな[BR]AIプレイヤーを打倒する。</String>
+    </StringTable>
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_DefeatRandomAIPlayer_Progress_Format</Label>
+        <String>{PLAYERFACTIONLONG}を打倒: あと{AMOUNT}個のコア惑星を征服</String>
+    </StringTable>
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_ClaimRelics_Name</Label>
+        <String>プリカーサーの遺物を獲得</String>
+    </StringTable>
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_ClaimRelics_Desc</Label>
+        <String>プリカーサーの遺物の過半数を獲得する。</String>
+    </StringTable>
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_ClaimRelics_Progress_Format</Label>
+        <String>プリカーサーの遺物を獲得: {AMOUNT} / {VALUE}</String>
+    </StringTable>
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_ClaimPrecursorWorlds_Name</Label>
+        <String>プリカーサー惑星を獲得</String>
+    </StringTable>
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_ClaimPrecursorWorlds_Desc</Label>
+        <String>プリカーサー惑星の過半数を獲得する。</String>
+    </StringTable>
+    <StringTable>
+        <Label>AgendaVictoryConditionDef_ClaimPrecursorWorlds_Progress_Format</Label>
+        <String>プリカーサー惑星を獲得: {AMOUNT} / {VALUE}</String>
+    </StringTable>
+</StringTableList>
