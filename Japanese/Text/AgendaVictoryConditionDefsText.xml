@@ -11,11 +11,11 @@
     </StringTable>
     <StringTable>
         <Label>AgendaVictoryConditionDef_DefeatRandomAIPlayer_Name</Label>
-        <String>ランダムなAIプレイヤーを打倒</String>
+        <String>無作為に選ばれたAIを打倒</String>
     </StringTable>
     <StringTable>
         <Label>AgendaVictoryConditionDef_DefeatRandomAIPlayer_Desc</Label>
-        <String>別のセクターから開始したランダムな[BR]AIプレイヤーを打倒する。</String>
+        <String>別のセクターで開始した[BR]AIプレイヤーの中から、[BR]無作為に選ばれた1人を打倒する。</String>
     </StringTable>
     <StringTable>
         <Label>AgendaVictoryConditionDef_DefeatRandomAIPlayer_Progress_Format</Label>

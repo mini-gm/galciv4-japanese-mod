@@ -22,7 +22,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrantAllocation_OptionB_Name</Label>
-    <String>(応用産業に振り向ける)</String>
+    <String>(産業向けの応用研究に回す)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrantAllocation_OptionB_Bonus</Label>
@@ -34,7 +34,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrantAllocation_OptionC_Bonus</Label>
-    <String>研究所は歓喜し、ギルドは製品を生まない金に不満を漏らす。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>研究所は喜び、ギルドは製品に結びつかぬ出費を嘆く。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <!-- ===== 2. The Automation Bill (Industrialists vs Progressives) ===== -->
   <StringTable>
@@ -76,7 +76,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_OldQuarter_Flavor</Label>
-    <String>産業拡張の計画地に歴史地区がある。[BR]建物は美しく、土地には価値があり、[BR]人々の感情は高ぶっている。</String>
+    <String>産業拡張の計画地に歴史地区がある。[BR]建物は美しく、土地の価値も高い。[BR]人々の間で対立が激しくなっている。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_OldQuarter_OptionA_Name</Label>
@@ -109,7 +109,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GuildCharterRenewal_Flavor</Label>
-    <String>大ギルドの特許状が更新の時期を迎えた。[BR]産業主義者は交易特権の拡大を望み、[BR]伝統主義者は古くからのやり方に根ざした[BR]地域の協同組合を支持している。</String>
+    <String>大ギルドの特許状が更新の時期を迎えた。[BR]産業主義者は貿易特権の拡大を望み、[BR]伝統主義者は古くからのやり方に根ざした[BR]地域の協同組合を支持している。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GuildCharterRenewal_OptionA_Name</Label>
@@ -121,7 +121,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GuildCharterRenewal_OptionB_Name</Label>
-    <String>(ギルドに新たな交易特権を与える)</String>
+    <String>(ギルドに新たな貿易特権を与える)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GuildCharterRenewal_OptionB_Bonus</Label>
@@ -150,7 +150,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DefenseContract_OptionA_Bonus</Label>
-    <String>収入は入るが、どちらの陣営も望みのものは得られなかった。[BR]</String>
+    <String>収益は得られるが、どちらの陣営の望みもかなわなかった。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DefenseContract_OptionB_Name</Label>
@@ -166,7 +166,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DefenseContract_OptionC_Bonus</Label>
-    <String>海軍は牙を得るが、その過程で戦略資源が消費される。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>海軍の攻撃力は増すが、戦略資源を消費する。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <!-- ===== 6. The Blockade Question (Industrialists vs Militarists) ===== -->
   <StringTable>
@@ -175,7 +175,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_BlockadeQuestion_Flavor</Label>
-    <String>敵対勢力が重要な交易回廊を押さえている。[BR]産業主義者は安価な商品で相手を[BR]出し抜くことを望み、軍国主義者は[BR]艦隊による封鎖を求めている。</String>
+    <String>敵対勢力が重要な貿易回廊を押さえている。[BR]産業主義者は相手より安く商品を売ることを[BR]望み、軍国主義者は艦隊による封鎖を[BR]求めている。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_BlockadeQuestion_OptionA_Name</Label>
@@ -187,11 +187,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_BlockadeQuestion_OptionB_Name</Label>
-    <String>(商業で相手を出し抜く)</String>
+    <String>(相手より安く商品を売る)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_BlockadeQuestion_OptionB_Bonus</Label>
-    <String>交易収入が流れ込むが、初期投資は大きい。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持。[BR]</String>
+    <String>貿易で収益を得るが、初期投資は大きい。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_BlockadeQuestion_OptionC_Name</Label>
@@ -208,7 +208,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GenomeArchive_Flavor</Label>
-    <String>古代のゲノム・アーカイブが発掘された。[BR]進歩主義者はその研究を望み、伝統主義者は[BR]建国者たちの神聖な遺物として保存する[BR]ことを望んでいる。</String>
+    <String>古代のゲノム・アーカイブが発掘された。[BR]進歩主義者はその研究を望み、伝統主義者は[BR]文明の創始者たちの神聖な遺物として[BR]保存することを望んでいる。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GenomeArchive_OptionA_Name</Label>
@@ -232,7 +232,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GenomeArchive_OptionC_Bonus</Label>
-    <String>アーカイブは建国者たちの記念碑となり、文化の影響力を広める。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>アーカイブは文明の創始者たちを記念する碑となり、[BR]文化の影響力を広める。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <!-- ===== 8. Curriculum Reform (Progressives vs Traditionalists) ===== -->
   <StringTable>
@@ -261,16 +261,16 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CurriculumReform_OptionC_Name</Label>
-    <String>(公民・伝統課程を義務化する)</String>
+    <String>(公民・文化遺産課程を義務化する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CurriculumReform_OptionC_Bonus</Label>
-    <String>文化的な教養が深まる。投資は控えめだが、無償ではない。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
+    <String>文化的な教養が深まる。少額ながら費用はかかる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
   </StringTable>
   <!-- ===== 9. Weaponized Discovery (Progressives vs Militarists) ===== -->
   <StringTable>
     <Label>PartyEvent_WeaponizedDiscovery_Name</Label>
-    <String>兵器化された発見</String>
+    <String>研究成果の軍事転用</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_WeaponizedDiscovery_Flavor</Label>
@@ -290,7 +290,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_WeaponizedDiscovery_OptionB_Bonus</Label>
-    <String>知識は自由に広まるが、公開事業の資金は安くない。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>知識は自由に広まるが、公開には費用がかさむ。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_WeaponizedDiscovery_OptionC_Name</Label>
@@ -303,11 +303,11 @@
   <!-- ===== 10. The Deep-Space Probe (Progressives vs Militarists) ===== -->
   <StringTable>
     <Label>PartyEvent_DeepSpaceProbe_Name</Label>
-    <String>深宇宙探査機</String>
+    <String>深宇宙探査船</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DeepSpaceProbe_Flavor</Label>
-    <String>深宇宙探査機が、既知宙域の外縁で[BR]異常な信号を検知した。進歩主義者は調査を[BR]望み、軍国主義者は武装した護衛を送る[BR]よう求めている。</String>
+    <String>深宇宙探査船が、既知宙域の外縁で[BR]異常な信号を検知した。進歩主義者は調査を[BR]望み、軍国主義者は武装した護衛を送る[BR]よう求めている。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DeepSpaceProbe_OptionA_Name</Label>
@@ -344,7 +344,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Memorial_OptionA_Name</Label>
-    <String>(簡素な銘板を捧げて終わりにする)</String>
+    <String>(簡素な記念銘板の設置で済ませる)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Memorial_OptionA_Bonus</Label>
@@ -385,7 +385,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_BorderUnrest_OptionB_Name</Label>
-    <String>(文化交流と使節に投資する)</String>
+    <String>(文化交流と使節派遣に投資する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_BorderUnrest_OptionB_Bonus</Label>
@@ -406,11 +406,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CorporatePatronage_Flavor</Label>
-    <String>産業ギルドが、見返りと引き換えに[BR]あなたの政府を後押しすると申し出ている。[BR]投資を増やすほど、彼らの貢献も大きくなる。</String>
+    <String>産業ギルドが、資金提供と引き換えに[BR]あなたの政府を後押しすると申し出ている。[BR]投資を増やすほど、彼らの貢献も大きくなる。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CorporatePatronage_OptionA_Name</Label>
-    <String>(控えめな関与)</String>
+    <String>(少額を投資する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CorporatePatronage_OptionA_Bonus</Label>
@@ -426,7 +426,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CorporatePatronage_OptionC_Name</Label>
-    <String>(ギルドとの壮大な同盟)</String>
+    <String>(ギルドと大同盟を結ぶ)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CorporatePatronage_OptionC_Bonus</Label>
@@ -439,11 +439,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_EndowmentSciences_Flavor</Label>
-    <String>進歩主義運動が科学基金への資金提供を[BR]求めている。関与を深めるほど、より大きな[BR]飛躍が生まれる。</String>
+    <String>進歩主義者が科学振興基金への出資を[BR]求めている。出資額が大きいほど、[BR]より大きな研究成果が期待できる。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_EndowmentSciences_OptionA_Name</Label>
-    <String>(控えめな基金)</String>
+    <String>(小規模な基金)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_EndowmentSciences_OptionA_Bonus</Label>
@@ -459,24 +459,24 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_EndowmentSciences_OptionC_Name</Label>
-    <String>(壮大な科学基金)</String>
+    <String>(大型の科学振興基金)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_EndowmentSciences_OptionC_Bonus</Label>
-    <String>全く新しい分野が次々と開かれ、研究の出力が急増する。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
+    <String>新分野が次々に開け、研究成果が急増する。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
   </StringTable>
   <!-- ===== 15. War Bonds (Militarists - Patronage) ===== -->
   <StringTable>
     <Label>PartyEvent_WarBonds_Name</Label>
-    <String>戦時国債</String>
+    <String>戦時公債</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_WarBonds_Flavor</Label>
-    <String>軍が艦隊拡充の資金を得るため、戦時国債を[BR]発行している。政府の投資額が大きいほど、[BR]艦隊は強力になる。</String>
+    <String>軍が艦隊拡充の資金を得るため、戦時公債を[BR]発行している。政府の投資額が大きいほど、[BR]艦隊は強力になる。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_WarBonds_OptionA_Name</Label>
-    <String>(小口の国債を購入する)</String>
+    <String>(小口の公債を購入する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_WarBonds_OptionA_Bonus</Label>
@@ -484,7 +484,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_WarBonds_OptionB_Name</Label>
-    <String>(大規模な国債計画に出資する)</String>
+    <String>(大規模な公債発行計画に出資する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_WarBonds_OptionB_Bonus</Label>
@@ -492,11 +492,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_WarBonds_OptionC_Name</Label>
-    <String>(巨額の国債を引き受ける)</String>
+    <String>(巨額の公債を引き受ける)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_WarBonds_OptionC_Bonus</Label>
-    <String>軍は新たな艦船で膨れ上がる。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
+    <String>新造艦で軍備が増強される。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
   </StringTable>
   <!-- ===== 16. Heritage Trust (Traditionalists - Patronage) ===== -->
   <StringTable>
@@ -505,11 +505,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_HeritageTrust_Flavor</Label>
-    <String>伝統主義運動が、文化の保存に資金を出す[BR]遺産基金を提案した。関与を深めるほど、[BR]文化の根はより深くなる。</String>
+    <String>伝統主義者が、文化の保存に資金を出す[BR]遺産基金を提案した。出資額が大きいほど[BR]文化は深く根付く。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_HeritageTrust_OptionA_Name</Label>
-    <String>(控えめな基金)</String>
+    <String>(小規模な基金)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_HeritageTrust_OptionA_Bonus</Label>
@@ -525,20 +525,20 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_HeritageTrust_OptionC_Name</Label>
-    <String>(壮大な遺産基金)</String>
+    <String>(大規模な遺産基金)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_HeritageTrust_OptionC_Bonus</Label>
-    <String>遺産事業が文明全体を覆い、文化の影響力が急増する。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
+    <String>各地で遺産保存が進み、文化の影響力が急増する。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
   </StringTable>
   <!-- ===== 17. Founders' Day (Bipartisan) ===== -->
   <StringTable>
     <Label>PartyEvent_FoundersDay_Name</Label>
-    <String>建国記念日</String>
+    <String>文明創立記念日</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_FoundersDay_Flavor</Label>
-    <String>建国記念日が近づいている。どの政党も[BR]祝い方について一家言を持っている。</String>
+    <String>文明創立記念日が近づいている。[BR]どの政党も祝い方について[BR]一家言を持っている。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_FoundersDay_OptionA_Name</Label>
@@ -554,7 +554,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_FoundersDay_OptionB_Bonus</Label>
-    <String>商業と伝統が交わる。収入がわずかに増える。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
+    <String>商業と伝統が交わる。収益がわずかに増える。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_FoundersDay_OptionC_Name</Label>
@@ -579,7 +579,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CoalitionTalks_OptionA_Bonus</Label>
-    <String>政党はそれぞれの陣営に引き下がる。士気が下がる。[BR]</String>
+    <String>両党はそれぞれの陣営に戻る。士気が下がる。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CoalitionTalks_OptionB_Name</Label>
@@ -587,7 +587,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CoalitionTalks_OptionB_Bonus</Label>
-    <String>ギルドと研究者が共通の基盤を見いだす。製造が向上する。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
+    <String>ギルドと研究者が合意点を見いだす。製造が向上する。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CoalitionTalks_OptionC_Name</Label>
@@ -604,11 +604,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DataRights_Flavor</Label>
-    <String>膨大な人口データが集積された。[BR]産業主義者はそれを市場に売ることを望み、[BR]進歩主義者は研究のための共有財産として[BR]公開することを望んでいる。</String>
+    <String>膨大な人口データが集積された。[BR]産業主義者は市場での販売を望み、[BR]進歩主義者は研究用の共有財産として[BR]公開することを望んでいる。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DataRights_OptionA_Name</Label>
-    <String>(データを第三者預託で封印する)</String>
+    <String>(データを第三者に預けて封印する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DataRights_OptionA_Bonus</Label>
@@ -616,11 +616,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DataRights_OptionB_Name</Label>
-    <String>(データを市場に売る)</String>
+    <String>(データを市場で売る)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DataRights_OptionB_Bonus</Label>
-    <String>市民のデータが市場に出回り、収入が流れ込む。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>市民のデータが市場に出回り、収益が上がる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DataRights_OptionC_Name</Label>
@@ -637,11 +637,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Incubator_Flavor</Label>
-    <String>公費でテクノロジー・インキュベーターが[BR]設立されようとしている。産業主義者は商業的な[BR]スピンオフを、進歩主義者は研究系の[BR]スタートアップを支援したいと考えている。</String>
+    <String>技術系インキュベーターを公費で支援している。[BR]産業主義者は事業化を目指す独立企業を、[BR]進歩主義者は研究系のスタートアップを[BR]支援したいと考えている。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Incubator_OptionA_Name</Label>
-    <String>(基金を小規模で安全に保つ)</String>
+    <String>(小規模な基金を堅実に運用する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Incubator_OptionA_Bonus</Label>
@@ -649,11 +649,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Incubator_OptionB_Name</Label>
-    <String>(商業的なスピンオフを支援する)</String>
+    <String>(事業化を目指す独立企業を支援する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Incubator_OptionB_Bonus</Label>
-    <String>新事業が市場に出て製造能力が向上する。投資は大きい。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持。[BR]</String>
+    <String>新興企業の参入で製造能力が増すが、多額の投資が要る。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Incubator_OptionC_Name</Label>
@@ -661,7 +661,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Incubator_OptionC_Bonus</Label>
-    <String>新たな頭脳が古い課題に挑み、研究に恩恵がある。ただし戦略資源を消費する。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>新たな人材が長年の課題に挑み、研究が進む。ただし戦略資源を消費する。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <!-- ===== 21. Festival Sponsorship (Industrialists vs Traditionalists) ===== -->
   <StringTable>
@@ -694,7 +694,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_FestivalSponsorship_OptionC_Bonus</Label>
-    <String>伝統と文化の影響力が深まる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>伝統が根付き、[BR]文化の影響力が高まる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <!-- ===== 22. The Deep Vein (Industrialists vs Traditionalists) ===== -->
   <StringTable>
@@ -723,7 +723,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DeepVein_OptionC_Name</Label>
-    <String>(遺跡を聖地として奉献する)</String>
+    <String>(遺跡を聖地に定める)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_DeepVein_OptionC_Bonus</Label>
@@ -752,7 +752,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_PrivateerLicenses_OptionB_Bonus</Label>
-    <String>連合体の活動から収入が流れ込むが、そのやり方は望まぬ注目を集める。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>連合体の活動で収益が上がるが、その手口は悪目立ちする。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_PrivateerLicenses_OptionC_Name</Label>
@@ -769,7 +769,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_SurplusFleet_Flavor</Label>
-    <String>老朽化した軍艦の小艦隊が余剰と[BR]判定された。産業主義者は解体して部品に[BR]することを望み、軍国主義者は本土防衛用に[BR]改修することを望んでいる。</String>
+    <String>老朽化した軍艦の小艦隊が余剰と[BR]判定された。産業主義者は解体して部品を[BR]回収することを望み、軍国主義者は[BR]本土防衛用に改修することを望んでいる。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_SurplusFleet_OptionA_Name</Label>
@@ -785,7 +785,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_SurplusFleet_OptionB_Bonus</Label>
-    <String>原料が産業基盤に還流する。再加工への投資は大きい。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持。[BR]</String>
+    <String>原料は工場に戻るが、再加工には多額の投資が要る。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_SurplusFleet_OptionC_Name</Label>
@@ -802,7 +802,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CloningDebate_Flavor</Label>
-    <String>クローン技術は産業に応用できるほど[BR]成熟した。進歩主義者はクローンで労働力を[BR]生み出すことを望み、伝統主義者は自然な[BR]出生率を守りたいと考えている。</String>
+    <String>クローン技術は産業に応用できるほど[BR]成熟した。進歩主義者はクローンで労働力を[BR]確保したいと考え、伝統主義者は[BR]自然出産による出生率の維持を望んでいる。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CloningDebate_OptionA_Name</Label>
@@ -810,11 +810,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CloningDebate_OptionA_Bonus</Label>
-    <String>一時停止は慎重派を満足させるが、誰の心も躍らせない。</String>
+    <String>一時禁止で慎重派は満足するが、心躍る者はいない。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CloningDebate_OptionB_Name</Label>
-    <String>(労働力のクローン生産を認可する)</String>
+    <String>(労働用クローンの生産を認可する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CloningDebate_OptionB_Bonus</Label>
@@ -822,7 +822,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CloningDebate_OptionC_Name</Label>
-    <String>(自然な出生率を守る)</String>
+    <String>(自然出生率を維持する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_CloningDebate_OptionC_Bonus</Label>
@@ -843,7 +843,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_MotherTongue_OptionA_Bonus</Label>
-    <String>実際的な妥協策だ。クレジットで物事は回り続ける。[BR]</String>
+    <String>現実的な妥協策だ。クレジットで行政を維持する。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_MotherTongue_OptionB_Name</Label>
@@ -859,7 +859,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_MotherTongue_OptionC_Bonus</Label>
-    <String>文化の多様性が各惑星の影響力を深めるが、記録保存の基盤は安くない。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>文化の多様性で各惑星の影響力が増すが、記録保存の設備は高くつく。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <!-- ===== 27. Autonomous Command (Progressives vs Militarists) ===== -->
   <StringTable>
@@ -868,7 +868,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_AutonomousCommand_Flavor</Label>
-    <String>新たな戦術AIが配備可能になった。[BR]進歩主義者はシステムに完全な自律を[BR]与えることを望み、軍国主義者は[BR]指揮権を自軍の士官に残すべきだと[BR]主張している。</String>
+    <String>新たな戦術AIが配備可能になった。[BR]進歩主義者はAIに全ての判断を[BR]委ねることを望み、軍国主義者は[BR]指揮権を自軍の士官に残すべきだと[BR]主張している。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_AutonomousCommand_OptionA_Name</Label>
@@ -880,7 +880,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_AutonomousCommand_OptionB_Name</Label>
-    <String>(AIに完全な自律を与える)</String>
+    <String>(AIに全ての判断を委ねる)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_AutonomousCommand_OptionB_Bonus</Label>
@@ -901,7 +901,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_ForbiddenExperiment_Flavor</Label>
-    <String>ある研究チームが、軍事転用の可能性が[BR]ある物議を醸す実験の許可を求めている。[BR]得られるデータは計り知れない価値を持つか、[BR]あるいは危険なものになるだろう。</String>
+    <String>研究チームが、軍事転用の可能性を秘めた[BR]実験の許可を求め、物議を醸している。[BR]得られるデータは極めて貴重かもしれないし、[BR]危険なものかもしれない。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_ForbiddenExperiment_OptionA_Name</Label>
@@ -921,11 +921,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_ForbiddenExperiment_OptionC_Name</Label>
-    <String>(安全保障上の脅威として封鎖する)</String>
+    <String>(安全保障上の脅威として実験を禁じる)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_ForbiddenExperiment_OptionC_Bonus</Label>
-    <String>脅威は封じ込められ、警備の強化で犯罪が減る。投資は相応にかかる。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>脅威は封じ込められ、警備の強化で犯罪が減る。相応の投資が必要だ。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <!-- ===== 29. Veteran Reintegration (Traditionalists vs Militarists) ===== -->
   <StringTable>
@@ -934,7 +934,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_VeteranReintegration_Flavor</Label>
-    <String>退役軍人の一世代が、前線から帰還しつつある。[BR]伝統主義者は文化的な社会復帰プログラムを、[BR]軍国主義者は常設の予備役部隊を望んでいる。</String>
+    <String>ある世代の退役軍人が前線から帰還しつつある。[BR]伝統主義者は文化活動を通じた社会復帰支援を、[BR]軍国主義者は常設の予備役部隊を望んでいる。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_VeteranReintegration_OptionA_Name</Label>
@@ -946,7 +946,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_VeteranReintegration_OptionB_Name</Label>
-    <String>(文化的な社会復帰を支援する)</String>
+    <String>(復帰支援の文化事業に出資する)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_VeteranReintegration_OptionB_Bonus</Label>
@@ -1016,11 +1016,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_MarketStabilization_OptionB_Bonus</Label>
-    <String>各惑星で商業が強化される。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持。[BR]</String>
+    <String>各惑星で商業が活気づく。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_MarketStabilization_OptionC_Name</Label>
-    <String>(壮大な経済再編)</String>
+    <String>(大規模な経済再編)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_MarketStabilization_OptionC_Bonus</Label>
@@ -1033,7 +1033,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrandExperiment_Flavor</Label>
-    <String>科学界が文明規模の実験を提案している。[BR]関与の規模が、飛躍の規模を決める。</String>
+    <String>科学界が文明規模の実験を提案している。[BR]支援が手厚いほど大きな成果が見込める。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrandExperiment_OptionA_Name</Label>
@@ -1049,7 +1049,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrandExperiment_OptionB_Bonus</Label>
-    <String>新たな施設が稼働し、研究の出力が向上する。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
+    <String>新たな施設が稼働し、研究成果が増える。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrandExperiment_OptionC_Name</Label>
@@ -1057,7 +1057,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrandExperiment_OptionC_Bonus</Label>
-    <String>実験が研究体制を一変させ、研究が急増する。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
+    <String>実験で研究体制が一変し、研究が加速する。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
   </StringTable>
   <!-- ===== 33. The Grand Fleet Review (Militarists - Grand Project) ===== -->
   <StringTable>
@@ -1070,11 +1070,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrandFleetReview_OptionA_Name</Label>
-    <String>(控えめな観閲と査閲)</String>
+    <String>(小規模な観艦式と点検)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrandFleetReview_OptionA_Bonus</Label>
-    <String>艦隊がブーツを磨く━━ささやかな支援の表明だ。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
+    <String>乗員がブーツを磨く━━ささやかな支援の表明だ。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrandFleetReview_OptionB_Name</Label>
@@ -1086,11 +1086,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrandFleetReview_OptionC_Name</Label>
-    <String>(新造艦の就役を伴う壮大な観艦式)</String>
+    <String>(新造艦を全て就役させる大観艦式)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GrandFleetReview_OptionC_Bonus</Label>
-    <String>軍の自信がみなぎり、艦隊は即応性の頂点に達する。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
+    <String>軍に自信が満ち、艦隊の即応性は最高水準となる。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
   </StringTable>
   <!-- ===== 34. The Great Pilgrimage (Traditionalists - Grand Project) ===== -->
   <StringTable>
@@ -1099,11 +1099,11 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GreatPilgrimage_Flavor</Label>
-    <String>伝統主義運動が、建国の地を巡る[BR]文明規模の巡礼を提案している。関与の[BR]規模が文化的な影響を決める。</String>
+    <String>伝統主義者が、文明発祥の地を巡る[BR]文明全体での巡礼を提案している。[BR]支援の規模が文化的な影響を左右する。</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GreatPilgrimage_OptionA_Name</Label>
-    <String>(控えめな巡礼団)</String>
+    <String>(小規模な巡礼団)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GreatPilgrimage_OptionA_Bonus</Label>
@@ -1111,7 +1111,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GreatPilgrimage_OptionB_Name</Label>
-    <String>(儀式を尽くした野心的な巡礼)</String>
+    <String>(全ての儀式を行う本格的な巡礼)</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_GreatPilgrimage_OptionB_Bonus</Label>
@@ -1148,7 +1148,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Census_OptionB_Bonus</Label>
-    <String>新しいデータが商業と研究の両方を研ぎ澄ます。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
+    <String>新しいデータが商業と研究の両方に役立つ。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Census_OptionC_Name</Label>
@@ -1156,12 +1156,12 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_Census_OptionC_Bonus</Label>
-    <String>昔ながらの調査が地域の絆と市民の秩序を強める。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
+    <String>戸別調査で地域の絆が深まり、秩序が保たれる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
   </StringTable>
   <!-- ===== 36. Trade Delegation (Bipartisan) ===== -->
   <StringTable>
     <Label>PartyEvent_TradeDelegation_Name</Label>
-    <String>通商使節団</String>
+    <String>貿易使節団</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_TradeDelegation_Flavor</Label>
@@ -1181,7 +1181,7 @@
   </StringTable>
   <StringTable>
     <Label>PartyEvent_TradeDelegation_OptionB_Bonus</Label>
-    <String>交易の結びつきが深まり、収益と文化的な絆が向上する。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
+    <String>貿易関係が深まり、収益が増し、文化的な絆も強まる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>PartyEvent_TradeDelegation_OptionC_Name</Label>

@@ -4,7 +4,7 @@
     xsi:noNamespaceSchemaLocation="../../Schema/Lib/StringTable.xsd">
     <StringTable>
         <Label>REFINE_LOYALTY_Intro</Label>
-        <String>忠誠心とは、[BR]リーダーのあなたに対する評価です。[BR]統治者の忠誠心は、[BR]市民の支持率を変化させます。</String>
+        <String>忠誠心は、リーダーがあなたを[BR]どう評価しているかを示します。[BR]統治者の忠誠心は、[BR]市民の支持率を変化させます。</String>
     </StringTable>
     <StringTable>
         <Label>REFINE_LOYALTY_ApprovalOnColony_Format</Label>
@@ -16,11 +16,11 @@
     </StringTable>
     <StringTable>
         <Label>REFINE_LOYALTY_CurveHeading</Label>
-        <String>忠誠心ごとの統治者による支持率[BR](以下の値の間で補間):</String>
+        <String>統治者の忠誠心と市民の支持率[BR](中間の値は補間):</String>
     </StringTable>
     <StringTable>
         <Label>REFINE_LOYALTY_CurvePoint_Format</Label>
-        <String>忠誠心 %s: 市民の支持率 %s%%</String>
+        <String>%s 忠誠心: %s%% 市民の支持率</String>
     </StringTable>
     <StringTable>
         <Label>REFINE_LOYALTY_ThresholdHeading</Label>
@@ -28,7 +28,7 @@
     </StringTable>
     <StringTable>
         <Label>REFINE_LOYALTY_LeaderThreshold_Format</Label>
-        <String>%s未満: リーダーと外交官が任務を辞任する場合があります。</String>
+        <String>%s未満: リーダーや外交官が職を辞する場合があります。</String>
     </StringTable>
     <StringTable>
         <Label>REFINE_LOYALTY_CommanderThreshold_Format</Label>
@@ -36,11 +36,11 @@
     </StringTable>
     <StringTable>
         <Label>REFINE_LOYALTY_VassalThreshold_Format</Label>
-        <String>%s未満: 権力が過剰拡大している間、[BR]帝国の従属惑星の統治者が反乱を起こす恐れがあります。</String>
+        <String>%s未満: 権力不足で帝国が過剰拡大の状態にあると、[BR]従属惑星の統治者が反乱を起こす恐れがあります。</String>
     </StringTable>
     <StringTable>
         <Label>REFINE_LOYALTY_VassalChance_Format</Label>
-        <String>毎ターンの反乱確率: 忠誠心が%sを下回る1ポイントごとに1%%(最低1%%)、最大%s%%。</String>
+        <String>毎ターンの反乱確率: 忠誠心が%sより1ポイント低いごとに1%%(最低1%%、最大%s%%)。</String>
     </StringTable>
     <StringTable>
         <Label>REFINE_LOYALTY_VassalRebellionEnds_Format</Label>
@@ -60,7 +60,7 @@
     </StringTable>
     <StringTable>
         <Label>REFINE_PEDIA_Adjacency_Text</Label>
-        <String>施設は、隣接するタイルの一致するボーナスから[BR]レベルを得ます。隣接する各発生源では、[BR]一致するプラスのボーナスを[BR]全て加算するのではなく、[BR]最も大きいものだけが適用されます。[BR]一致するペナルティのうち最も大きいものも、[BR]その寄与を減らします。施設、タイルの特徴、[BR]市民からの寄与は、[BR]隣接する6方向の分が合計されます。[BR]地区のアップグレード・プロジェクトは、[BR]それぞれ対応する地区タイプに[BR]+1 レベルを加えます。レベルは施設ごとの[BR]レベルボーナスに従って施設を強化するので、[BR]場所を選ぶ前に[BR]施設のプレビューを確認してください。</String>
+        <String>施設は、隣接するタイルから対応するボーナスを[BR]受けるとレベルが上がります。発生源ごとに[BR]対象となるプラスのボーナスを全て足すのでは[BR]なく、最も大きいものだけを適用します。[BR]そこから対象となる最大のペナルティを[BR]差し引きます。隣接する6方向の施設、[BR]タイルの特徴、市民から得られる値を[BR]合計します。[BR]地区のアップグレード・プロジェクトは、[BR]それぞれ対応する地区タイプに[BR]+1 レベルを加えます。レベルが上がると、[BR]施設固有のレベルボーナスで強化されます。[BR]建設場所を決める前に[BR]施設のプレビューを確認してください。</String>
     </StringTable>
     <StringTable>
         <Label>REFINE_PEDIA_Citizens_Title</Label>
@@ -76,7 +76,7 @@
     </StringTable>
     <StringTable>
         <Label>REFINE_PEDIA_Loyalty_Text</Label>
-        <String>忠誠心とは、リーダーのあなたに対する評価です。[BR]統治者の忠誠心は、[BR]忠誠心のツールチップに示される[BR]値の間の曲線に従って、[BR]そのコロニーの市民の支持率を変化させます。[BR]リーダーの忠誠心の値にカーソルを合わせると、[BR]ゲームデータから読み取った[BR]現在の支持率への効果、曲線の各点、[BR]関連するしきい値を確認できます。[BR]忠誠心の低いリーダーや外交官は[BR]辞任することがあり、コマンダーは[BR]海賊になることがあります。[BR]帝国の従属惑星の統治者は、帝国の権力が[BR]過剰拡大している間、しきい値を下回ると[BR]反乱を起こすことがあります。</String>
+        <String>忠誠心は、リーダーがあなたを[BR]どう評価しているかを示します。[BR]統治者の忠誠心によって、[BR]そのコロニーの市民の支持率が変化します。[BR]変化の度合いは、忠誠心のツールチップに示された[BR]各値を結ぶ曲線で決まります。[BR]リーダーの忠誠心の値にカーソルを合わせると、[BR]ゲームデータに基づく現在の支持率への効果、[BR]曲線の各点、関連するしきい値を確認できます。[BR]忠誠心の低いリーダーや外交官は[BR]辞任することがあり、コマンダーは[BR]海賊になることがあります。[BR]権力不足で帝国が過剰拡大の状態にあるとき、[BR]従属惑星の統治者の忠誠心がしきい値を下回ると、[BR]反乱を起こすことがあります。</String>
     </StringTable>
     <StringTable>
         <Label>REFINE_PEDIA_Control_Title</Label>
@@ -84,7 +84,7 @@
     </StringTable>
     <StringTable>
         <Label>REFINE_PEDIA_Control_Text</Label>
-        <String>統制力は、執行命令に消費する資源です。[BR]命令には統制力、クレジット、前提条件、[BR]有効な対象が必要な場合があります。[BR]表示される統制力のコストは、[BR]クールダウンとは別です。命令を発令したら、[BR]同じ命令を再び使うには[BR]その命令のクールダウン(月数)を[BR]待つ必要があります。[BR]コストは命令によって異なり、[BR]クールダウンの補正で[BR]待ち時間が変わることもあるので、[BR]命令の現在のツールチップを確認してください。[BR]クールダウンが終わっても、[BR]資源のコストやその他の条件は免除されません。</String>
+        <String>統制力は、執行命令に消費する資源です。[BR]命令には統制力、クレジット、前提条件、[BR]有効な対象が必要な場合があります。[BR]表示される統制力のコストは、[BR]クールダウンとは別です。[BR]同じ命令を再び使うには、[BR]発令後に所定のクールダウン期間(月数)が[BR]過ぎるのを待つ必要があります。[BR]コストは命令によって異なり、[BR]クールダウンの補正で[BR]待ち時間が変わることもあるので、[BR]命令の現在のツールチップを確認してください。[BR]クールダウンが終わっても、[BR]資源のコストやその他の条件は免除されません。</String>
     </StringTable>
   <StringTable>
     <!-- %1 = effect stat display name (from StatTypeDisplayDefs; Resolve -> STATNAME_PlanetaryDefensesMaxHP) -->

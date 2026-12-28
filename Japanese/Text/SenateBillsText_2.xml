@@ -11,7 +11,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_AntimatterSubsidyRepeal_FlavorText</Label>
-    <String>「安い燃料に注ぎ込むクレジットは、すべてどこか[BR]ほかから奪ったものだ。この議場がいまだに[BR]答えていない唯一の問いは、それがどこからか、だ」</String>
+    <String>「燃料を安くするためのクレジットは、[BR]どれもほかのどこかから奪ったものだ。[BR]この議場がいまだに答えていない問いはただ1つ。[BR]いったいどこから奪ったのか？」</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_AntimatterSubsidyRepeal_A_Label</Label>
@@ -19,7 +19,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_AntimatterSubsidyRepeal_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]全面撤廃[/COLOR][BR]補助金を打ち切り、差額は加盟惑星の懐に[BR]入れさせる。たとえ艦隊が燃料代に苦しむことに[BR]なっても。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]全面撤廃[/COLOR][BR]補助金を打ち切り、浮いた分は加盟惑星の[BR]懐に入る。艦隊が燃料代に苦しもうとも。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_AntimatterSubsidyRepeal_B_Label</Label>
@@ -27,7 +27,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_AntimatterSubsidyRepeal_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]補助金の拡大[/COLOR][BR]さらにクレジットを注ぎ込んで燃料を安く保ち、[BR]造船所を活気づける。その財源は民間人が[BR]負担する課税でまかなう。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]補助金の拡大[/COLOR][BR]さらにクレジットを注ぎ込んで燃料を安く保ち、[BR]造船所を活気づける。財源は民間人への[BR]課税でまかなう。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_AntimatterSubsidyRepeal_Compromise_Label</Label>
@@ -35,7 +35,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_AntimatterSubsidyRepeal_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]サンセット条項[/COLOR][BR]結論は将来の上院に委ねる。節度ある自制の[BR]姿勢は、言葉にせずとも諸外国に伝わるだろう。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]サンセット条項[/COLOR][BR]結論は将来の上院に委ねる。節度ある姿勢は[BR]言葉にせずとも異文明に伝わるだろう。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FleetAuxiliaryConscription_DisplayName</Label>
@@ -55,7 +55,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_FleetAuxiliaryConscription_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]徴兵の義務化[/COLOR][BR]動ける者はすべて造船所に召集し、[BR]力ずくで艦隊を築き上げる。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]徴兵の義務化[/COLOR][BR]動ける者はすべて造船所に召集し、[BR]地道に艦隊を築き上げる。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FleetAuxiliaryConscription_B_Label</Label>
@@ -79,7 +79,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_OpenArchivesTreaty_Description</Label>
-    <String>連邦が蓄積してきた研究アーカイブ[BR]は万人のものか、それとも対価を[BR]払える者のものかを決める条約。</String>
+    <String>連邦が蓄積してきた[BR]研究アーカイブは万人のものか、[BR]それとも対価を払える者のものかを[BR]決める条約。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_OpenArchivesTreaty_FlavorText</Label>
@@ -99,7 +99,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_OpenArchivesTreaty_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]連邦特許局[/COLOR][BR]記録を使用許諾の窓口の奥にしまい込み、[BR]収益に語らせる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]連邦特許局[/COLOR][BR]アーカイブの利用を許可制にする。[BR]その是非は収益が物語るだろう。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_OpenArchivesTreaty_Compromise_Label</Label>
@@ -119,7 +119,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_CulturalEndowmentAct_FlavorText</Label>
-    <String>「文明は詩人によって記憶される。いずれにせよ、[BR]その請求書は届く」</String>
+    <String>「文明の名は、その詩人のおかげで後世に残る。[BR]どちらにせよ、請求書は文明に届く」</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_CulturalEndowmentAct_A_Label</Label>
@@ -143,7 +143,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_CulturalEndowmentAct_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]文化遺産宝くじ[/COLOR][BR]国庫に頼らず自前で資金をまかなう、[BR]目立たない制度。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]文化遺産宝くじ[/COLOR][BR]連邦財政に頼らず、自前で資金を[BR]まかなう目立たない制度。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_SanctuaryWorldsResolution_DisplayName</Label>
@@ -151,11 +151,11 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_SanctuaryWorldsResolution_Description</Label>
-    <String>連邦の境界に押し寄せた数百万の[BR]避難民に関する決議。迎え入れるか、[BR]雇うか、書類にして片づけるか。</String>
+    <String>連邦の境界に押し寄せた数百万の[BR]避難民に関する決議。迎え入れるか、[BR]雇うか、書類処理だけで済ますか。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_SanctuaryWorldsResolution_FlavorText</Label>
-    <String>「この議場が投票しようとしまいと、船はやって[BR]来る。この投票が決めるのは、彼らが着いたとき[BR]我々が何者であるかだ」</String>
+    <String>「ここで投票しようとしまいと、船は次々と[BR]やって来る。投票で決まるのは、彼らを迎える[BR]我々がどんな文明であるかだ」</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_SanctuaryWorldsResolution_A_Label</Label>
@@ -171,7 +171,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_SanctuaryWorldsResolution_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]出稼ぎ労働者協約[/COLOR][BR]旅券は与えずに働かせ、[BR]歓迎の言葉より利益に語らせる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]出稼ぎ労働者協約[/COLOR][BR]旅券は与えずに働かせる。[BR]歓迎よりも利益率を優先する。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_SanctuaryWorldsResolution_Compromise_Label</Label>
@@ -179,7 +179,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_SanctuaryWorldsResolution_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]個別審査[/COLOR][BR]すべての申請を手作業で処理し、[BR]書類棚を高く積み上げる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]と[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]個別審査[/COLOR][BR]すべての申請を手作業で処理し、[BR]書類の山を高く積み上げる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]と[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_StarlaneBeaconNetwork_DisplayName</Label>
@@ -187,7 +187,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_StarlaneBeaconNetwork_Description</Label>
-    <String>連邦の交易航路を航法ビーコンで[BR]照らすインフラ計画。規模は、上院[BR]が出す予算次第。</String>
+    <String>連邦の貿易航路を航法ビーコンで[BR]照らすインフラ計画。規模は[BR]上院が出す予算次第。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_StarlaneBeaconNetwork_FlavorText</Label>
@@ -207,7 +207,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_StarlaneBeaconNetwork_Ambitious_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]中継格子網[/COLOR][BR]航路に本格的な通信網を敷き、[BR]商業をその信号に従わせる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]中継格子網[/COLOR][BR]航路に本格的な通信網を敷き、[BR]信号で商船を導く。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_StarlaneBeaconNetwork_Grand_Label</Label>
@@ -215,7 +215,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_StarlaneBeaconNetwork_Grand_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]壮大なビーコン網[/COLOR][BR]ビーコン網を完成させ、旗艦貨物船で[BR]航路が商売に開かれていることを示す。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]壮大なビーコン網[/COLOR][BR]ビーコン網を完成させ、旗艦の貨物船を[BR]航行させて貿易航路の開通を示す。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticGrainReserve_DisplayName</Label>
@@ -235,7 +235,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticGrainReserve_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]戦略備蓄[/COLOR][BR]穀物庫を満たし、連邦に安眠を与える。[BR]国庫にはその重みがのしかかるが。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]戦略備蓄[/COLOR][BR]穀物庫を満たせば、連邦は安眠できる。[BR]その重みは連邦財政にのしかかるが。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticGrainReserve_B_Label</Label>
@@ -259,7 +259,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_FrontierDoctrineAct_Description</Label>
-    <String>連邦の辺境が何のためにあるかを[BR]定めるドクトリン。科学か、安全か、[BR]売却か。</String>
+    <String>連邦の辺境が何のためにあるかを[BR]定めるドクトリン。科学か、[BR]安全保障か、売却か。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FrontierDoctrineAct_FlavorText</Label>
@@ -291,7 +291,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_UniversalBallotAct_DisplayName</Label>
-    <String>ユニバーサル投票法</String>
+    <String>普通投票法</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_UniversalBallotAct_Description</Label>
@@ -307,7 +307,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_UniversalBallotAct_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]直接投票[/COLOR][BR]市民に自らの指導者を選ばせ、[BR]その選択がどうであれ受け入れる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]直接投票[/COLOR][BR]市民に自らのリーダーを選ばせ、[BR]その選択がどうであれ受け入れる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_UniversalBallotAct_B_Label</Label>
@@ -323,7 +323,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_UniversalBallotAct_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]視察委員会[/COLOR][BR]委員会を派遣して問題を調査させ、[BR]巡回する代表団に住民を魅了させる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]視察委員会[/COLOR][BR]委員会を派遣して問題を調査させ、[BR]代表団が各地で住民の心をつかむ。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederationDayAct_DisplayName</Label>
@@ -335,7 +335,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederationDayAct_FlavorText</Label>
-    <String>「休日ほど連邦を団結させるものはない。そして、[BR]休日ほど国庫を早く分裂させるものもない」</String>
+    <String>「休日ほど連邦を団結させるものはない。[BR]連邦の財布をこれほど早く軽くするものもない」</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederationDayAct_A_Label</Label>
@@ -380,7 +380,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalMintReform_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]健全クレジット本位制[/COLOR][BR]信用を引き締め、健全な通貨が[BR]生み出すものを国庫に収める。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]健全クレジット本位制[/COLOR][BR]クレジットの供給を絞り、[BR]通貨の安定が生む利益を[BR]連邦の財源に充てる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalMintReform_B_Label</Label>
@@ -388,7 +388,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalMintReform_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]通貨の大量発行[/COLOR][BR]通貨を惜しみなく刷り、不安もろとも[BR]安いクレジットで航路を満たす。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]通貨の大量発行[/COLOR][BR]不安は承知で通貨を大量に刷り、[BR]航路に安いクレジットをばらまく。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalMintReform_Compromise_Label</Label>
@@ -416,7 +416,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_BorderPatrolCharter_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]哨戒戦隊[/COLOR][BR]境界に艦艇を配備し、辺境の民に空っぽの空[BR]以外の眺めを与える。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]哨戒戦隊[/COLOR][BR]境界に艦船を配備する。辺境の住民にも、[BR]何もない空以外に眺めるものができる。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_BorderPatrolCharter_B_Label</Label>
@@ -424,7 +424,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_BorderPatrolCharter_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]センサー登録網[/COLOR][BR]艦艇ではなくセンサーで辺境を見張り、目に[BR]見える秩序で外縁部を落ち着かせる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]センサー登録網[/COLOR][BR]艦船の代わりにセンサーで辺境を見張る。[BR]秩序が保たれていると分かれば、[BR]外縁部の住民も安心する。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_BorderPatrolCharter_Compromise_Label</Label>
@@ -452,7 +452,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_PrivateerLettersAct_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]私掠免許状の発行[/COLOR][BR]私掠船を解き放ち、[BR]鹵獲した船をすべて造船所の糧にする。[BR]商人がどれほど損をしようとも。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]私掠免許状の発行[/COLOR][BR]私掠船を解き放ち、[BR]鹵獲した船をすべて造船所に回す。[BR]商人がどれほど損をしようとも。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_PrivateerLettersAct_B_Label</Label>
@@ -460,7 +460,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_PrivateerLettersAct_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]私掠の禁止[/COLOR][BR]私掠免許状を禁止する。[BR]連邦の自制に、銀河は信頼と[BR]穏やかな航路で報いるだろう。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]私掠の禁止[/COLOR][BR]私掠免許状の発行を禁じる。[BR]連邦の自制に、銀河は信頼と[BR]穏やかな航路で報いるだろう。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_PrivateerLettersAct_Compromise_Label</Label>
@@ -468,7 +468,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_PrivateerLettersAct_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]懸賞金局[/COLOR][BR]国営の懸賞金事務所を設ける。[BR]貿易を危険にさらすことなく、[BR]戦利品のわずかな分け前を得る。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]懸賞金局[/COLOR][BR]連邦直営の懸賞金局を設ける。[BR]貿易を危険にさらすことなく、[BR]戦利品のわずかな分け前を得る。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_StrategicReserveArsenal_DisplayName</Label>
@@ -476,7 +476,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_StrategicReserveArsenal_Description</Label>
-    <String>予備役艦隊に関する法案。改装[BR]するか、更新するか、徹底的に[BR]棚卸しするか。</String>
+    <String>予備役艦隊に関する法案。[BR]改装するか、更新するか、[BR]徹底的に棚卸しするか。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_StrategicReserveArsenal_FlavorText</Label>
@@ -488,7 +488,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_StrategicReserveArsenal_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]再就役と改装[/COLOR][BR]保管中の退役船を引っ張り出し、[BR]再び役立つものにする。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]再就役と改装[/COLOR][BR]保管中の予備艦を引っ張り出し、[BR]再び役立つものにする。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_StrategicReserveArsenal_B_Label</Label>
@@ -496,7 +496,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_StrategicReserveArsenal_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]新造契約[/COLOR][BR]予備艦を解体して新造艦を発注する。[BR]代金は加盟惑星が負う信用払いだ。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]新造契約[/COLOR][BR]予備艦を解体して新造艦を発注する。[BR]代金は後払いで加盟惑星が負担する。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_StrategicReserveArsenal_Compromise_Label</Label>
@@ -512,7 +512,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_XenoarchaeologyMandate_Description</Label>
-    <String>連邦領内のプリカーサー遺跡に[BR]関する指令。科学に開放するか、[BR]誰に対しても閉ざすか。</String>
+    <String>連邦領内のプリカーサー遺跡に[BR]関する指令。[BR]科学者に開放するか、[BR]誰に対しても閉ざすか。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_XenoarchaeologyMandate_FlavorText</Label>
@@ -532,7 +532,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_XenoarchaeologyMandate_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]遺跡の封鎖[/COLOR][BR]死者が開け放した扉を閉ざし、[BR]そこで見つけたものは国家が保管する。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]遺跡の封鎖[/COLOR][BR]死者が開け放した扉を閉ざし、[BR]発見物は連邦政府が保管する。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_XenoarchaeologyMandate_Compromise_Label</Label>
@@ -540,7 +540,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_XenoarchaeologyMandate_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]遺産観光[/COLOR][BR]遺跡に入場料を課し、謎そのものに[BR]費用を稼がせる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]遺産観光[/COLOR][BR]遺跡の謎を目当てに来る客から[BR]入場料を取り、維持費を賄う。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalScholarshipExchange_DisplayName</Label>
@@ -560,7 +560,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalScholarshipExchange_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]万人のための奨学金[/COLOR][BR]知性に投資する。[BR]国家でさえ取り上げられないものを、[BR]すべての市民に持たせるのだ。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]万人のための奨学金[/COLOR][BR]人材に投資する。[BR]政府にも取り上げられないものを、[BR]すべての市民に持たせるのだ。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalScholarshipExchange_B_Label</Label>
@@ -568,7 +568,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalScholarshipExchange_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]産業界の奨学金[/COLOR][BR]教室の運営を企業に任せ、[BR]育成した人材を企業に使わせる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]産業界の奨学金[/COLOR][BR]企業に教育を任せ、[BR]自ら育てた人材を雇わせる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalScholarshipExchange_Compromise_Label</Label>
@@ -584,7 +584,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticBroadcastingCharter_Description</Label>
-    <String>連邦の電波に関する憲章。公共の[BR]声か、民間の市場か、それとも[BR]守られた壁か。</String>
+    <String>連邦の電波に関する憲章。[BR]公共放送か、民間の市場か、[BR]それとも厳格な情報統制か。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticBroadcastingCharter_FlavorText</Label>
@@ -596,7 +596,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticBroadcastingCharter_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]公共放送局[/COLOR][BR]視聴者の負担で運営される、[BR]連邦宙域の隅々まで届く公共の声を築く。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]公共放送局[/COLOR][BR]視聴者の負担で公共放送局を設立し、[BR]連邦宙域の隅々まで放送を届ける。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticBroadcastingCharter_B_Label</Label>
@@ -612,7 +612,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticBroadcastingCharter_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]ファイアウォール[/COLOR][BR]通信を封鎖し、[BR]何を通すかは国家が決める。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]ファイアウォール[/COLOR][BR]電波を厳しく管理し、[BR]放送の可否は政府が決める。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_PanSpeciesGamesAct_DisplayName</Label>
@@ -620,7 +620,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_PanSpeciesGamesAct_Description</Label>
-    <String>銀河最大の競技大会を開く法案。[BR]そして、スタジアムの費用を[BR]誰が払うかを決める法案。</String>
+    <String>銀河最大の競技大会を開き、[BR]競技場の費用を誰が負担するかを[BR]決める法案。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_PanSpeciesGamesAct_FlavorText</Label>
@@ -632,7 +632,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_PanSpeciesGamesAct_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]大会の開催[/COLOR][BR]競技場を建設して銀河を迎え入れる。[BR]栄光が先、請求書は後回しだ。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]大会の開催[/COLOR][BR]競技場を建て、銀河中の種族を招く。[BR]栄光が先、請求書は後回しだ。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_PanSpeciesGamesAct_B_Label</Label>
@@ -656,7 +656,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_DataPrivacyCharter_Description</Label>
-    <String>連邦が市民について何を知って[BR]よいかを定める憲章。すべてか、[BR]ほとんど何も知らないか。</String>
+    <String>連邦が把握してよい市民の情報の[BR]範囲を定める憲章。全てか、[BR]ごくわずかか。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_DataPrivacyCharter_FlavorText</Label>
@@ -668,7 +668,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_DataPrivacyCharter_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]沈黙の権利[/COLOR][BR]市民が姿を消す自由を認め、[BR]彼らを監視していた仕組みを解体する。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]沈黙の権利[/COLOR][BR]市民が追跡を拒む権利を認め、[BR]監視システムを撤去する。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_DataPrivacyCharter_B_Label</Label>
@@ -676,7 +676,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_DataPrivacyCharter_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]全域監視網[/COLOR][BR]あらゆる通路に監視網を張り巡らせ、[BR]市民の意向を問わず国家がすべてを見通す。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]全域監視網[/COLOR][BR]あらゆる通路に監視網を張り巡らせ、[BR]市民の意向を問わず政府が全てを監視する。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_DataPrivacyCharter_Compromise_Label</Label>
@@ -692,7 +692,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_CitizenshipStandardsAct_Description</Label>
-    <String>連邦市民権の代価を定める法案。[BR]無償か、一定期間の兵役か。</String>
+    <String>連邦の旅券の代価を定める法案。[BR]無償か、一定期間の兵役か。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_CitizenshipStandardsAct_FlavorText</Label>
@@ -704,7 +704,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_CitizenshipStandardsAct_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]帰化の全面開放[/COLOR][BR]名簿を開放し、旅券を望む者には[BR]誰であれ無条件で与える。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]帰化の全面開放[/COLOR][BR]市民登録を誰にでも認め、[BR]希望者には無条件で旅券を与える。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_CitizenshipStandardsAct_B_Label</Label>
@@ -712,7 +712,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_CitizenshipStandardsAct_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]兵役による市民権[/COLOR][BR]旅券は造船所で勝ち取らせ、[BR]志願者には市民になるまで艦隊を支えてもらう。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]兵役による市民権[/COLOR][BR]造船所での勤務を旅券の取得条件とし、[BR]市民権を求める新兵で艦隊の人員を補う。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_CitizenshipStandardsAct_Compromise_Label</Label>
@@ -720,7 +720,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_CitizenshipStandardsAct_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]ポイント制[/COLOR][BR]審査は書類に任せ、[BR]書類仕事の官僚機構が肥大するのを見守る。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]ポイント制[/COLOR][BR]申請者を書類で選別し、[BR]審査を担う官僚機構の肥大化を見守る。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
   </StringTable>
   <!-- Faction-flavored senate bill flavor quotes (original 10 bills x Terran/Drengin/Yor). -->
   <!-- Resolved by GovernmentWndShared::GetLocalFactionSenateBillFlavorText via the label   -->
@@ -741,15 +741,15 @@
   </StringTable>
   <StringTable>
     <Label>FACTION_TERRAN_SenateBill_StandingFleetMandate_FlavorText</Label>
-    <String>我々が武装するのは、他の誰も武装せずに[BR]済むようにするためだ。民主国家の艦隊は[BR]脅威ではなく、約束なのだ。</String>
+    <String>我々が武装するのは、他の誰も武装せずに[BR]済むようにするためだ。民主主義の艦隊は[BR]脅威ではなく、約束なのだ。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_DRENGIN_SenateBill_StandingFleetMandate_FlavorText</Label>
-    <String>常備艦隊とは、ひざまずく銀河のことだ。[BR]この動議は可決されるものと見込まれている。</String>
+    <String>常備艦隊があれば、銀河はひざまずく。[BR]この動議は可決される見込みだ。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_YOR_SenateBill_StandingFleetMandate_FlavorText</Label>
-    <String>抑止力とは確率関数である。船体が[BR]増えれば数値は改善する。賛成票を投じよ。</String>
+    <String>抑止力とは確率関数である。艦船が[BR]増えれば数値は改善する。賛成票を投じよ。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_TERRAN_SenateBill_UniversalEducationAct_FlavorText</Label>
@@ -761,7 +761,7 @@
   </StringTable>
   <StringTable>
     <Label>FACTION_YOR_SenateBill_UniversalEducationAct_FlavorText</Label>
-    <String>大規模な知識転送。炭素系では非効率だが、[BR]この構想は計算上成立する。</String>
+    <String>大規模な知識転送。炭素系生命体には[BR]非効率だが、この構想は計算上成立する。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_TERRAN_SenateBill_GalacticConvention_FlavorText</Label>
@@ -789,7 +789,7 @@
   </StringTable>
   <StringTable>
     <Label>FACTION_TERRAN_SenateBill_OpenWorldsAct_FlavorText</Label>
-    <String>境界が家族を養ったことなど一度もない。[BR]惑星を開放し、人々に船で投票させよう。</String>
+    <String>境界が家族を養ったことなど一度もない。[BR]惑星を開放し、人々に自分の船で[BR]移住先を選ばせよう。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_DRENGIN_SenateBill_OpenWorldsAct_FlavorText</Label>
@@ -797,11 +797,11 @@
   </StringTable>
   <StringTable>
     <Label>FACTION_YOR_SenateBill_OpenWorldsAct_FlavorText</Label>
-    <String>人口の流動は労働配分を最適化する。[BR]「故郷」への執着は、依然として有機体の[BR]非効率である。</String>
+    <String>人口の流動は労働配分を最適化する。[BR]「故郷」への執着は、今も有機体に特有の[BR]非効率を生んでいる。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_TERRAN_SenateBill_MercantileExpansionAct_FlavorText</Label>
-    <String>分かち合った繁栄は、勝ち得た忠誠だ。[BR]貨物船を飛ばそう。</String>
+    <String>繁栄を分かち合えば、忠誠を得られる。[BR]貨物船を飛ばそう。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_DRENGIN_SenateBill_MercantileExpansionAct_FlavorText</Label>
@@ -813,11 +813,11 @@
   </StringTable>
   <StringTable>
     <Label>FACTION_TERRAN_SenateBill_DaysOfMourningAct_FlavorText</Label>
-    <String>死者を忘れない人々は、平和がなぜ[BR]大切かを思い出させられる必要がない。</String>
+    <String>死者を忘れない人々に、平和がなぜ[BR]大切かを説く必要はない。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_DRENGIN_SenateBill_DaysOfMourningAct_FlavorText</Label>
-    <String>盛大に嘆け。公の場で示す悲嘆は、[BR]安上がりに測れる忠誠心だ。</String>
+    <String>盛大に嘆け。人前での嘆きぶりで[BR]忠誠心を測れば安く済む。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_YOR_SenateBill_DaysOfMourningAct_FlavorText</Label>
@@ -825,7 +825,7 @@
   </StringTable>
   <StringTable>
     <Label>FACTION_TERRAN_SenateBill_FleetModernizationAct_FlavorText</Label>
-    <String>我らの乗組員には、彼らと同じくらい[BR]勇敢な船体がふさわしい。艦隊を改修しよう。</String>
+    <String>我らの勇敢な乗組員には、それに劣らず[BR]勇敢な艦船がふさわしい。艦隊を改修しよう。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_DRENGIN_SenateBill_FleetModernizationAct_FlavorText</Label>
@@ -841,7 +841,7 @@
   </StringTable>
   <StringTable>
     <Label>FACTION_DRENGIN_SenateBill_GalacticHeritagePreservationAct_FlavorText</Label>
-    <String>遺跡は保存せよ。征服した者たちの[BR]歴史は、教訓に満ちた戦利品となる。</String>
+    <String>遺跡は保存せよ。征服された者たちの[BR]歴史は、教訓に満ちた戦利品となる。</String>
   </StringTable>
   <StringTable>
     <Label>FACTION_YOR_SenateBill_GalacticHeritagePreservationAct_FlavorText</Label>
@@ -866,7 +866,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_SmallWorldsEnterpriseAct_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]地元企業助成金[/COLOR][BR]街角の商店を支援する。[BR]チェーン店が来る前に、[BR]大通りに活気をもたらすのだ。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]地元企業助成金[/COLOR][BR]街角の商店を支援する。[BR]フランチャイズが進出する前に、[BR]目抜き通りに活気をもたらすのだ。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_SmallWorldsEnterpriseAct_B_Label</Label>
@@ -946,7 +946,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_GrandObservatoryProgram_Ambitious_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]観測アレイ[/COLOR][BR]観測アレイを建設し、[BR]誰も目を向けなかった彼方まで見通す。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]観測アレイ[/COLOR][BR]観測アレイを建設し、誰も観測する[BR]価値を認めなかった遠方まで[BR]連邦の目が届くようにする。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GrandObservatoryProgram_Grand_Label</Label>
@@ -954,7 +954,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_GrandObservatoryProgram_Grand_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]観測アレイと旗艦[/COLOR][BR]観測アレイを建設するとともに、[BR]望遠鏡の発見を追う旗艦を送り出す。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]観測アレイと旗艦[/COLOR][BR]観測アレイを建設し、望遠鏡で[BR]見つけたものを追跡調査するため[BR]旗艦を送り出す。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_DeepSpaceRelayGrid_DisplayName</Label>
@@ -990,7 +990,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_DeepSpaceRelayGrid_Grand_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]商用帯域[/COLOR][BR]中継網を築き、国家の通信と並行して[BR]商人に帯域を売る。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]商用帯域[/COLOR][BR]中継網を築き、政府の通信に加えて[BR]商人向けに帯域を販売する。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_DisasterInsurancePool_DisplayName</Label>
@@ -998,7 +998,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_DisasterInsurancePool_Description</Label>
-    <String>連邦の不運な日に備える共同基金。[BR]薄い毛布か、本格的な補償か、[BR]あるいは安全そのものという評判か。</String>
+    <String>連邦の災難に備える共同基金。[BR]手薄な補償か、本格的な補償か、[BR]それとも安全な連邦との評判まで[BR]手に入れるか。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_DisasterInsurancePool_FlavorText</Label>
@@ -1006,11 +1006,11 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_DisasterInsurancePool_Modest_Label</Label>
-    <String>薄い毛布</String>
+    <String>手薄な補償</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_DisasterInsurancePool_Modest_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]薄い毛布[/COLOR][BR]連邦が努力したと言える程度の[BR]補償だけを用意する。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]手薄な補償[/COLOR][BR]連邦が努力したと言える程度の[BR]補償だけを用意する。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_DisasterInsurancePool_Ambitious_Label</Label>
@@ -1034,7 +1034,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_MemberWorldGrantsCommission_Description</Label>
-    <String>連邦の資金を外へ流す委員会。[BR]細々とか、たっぷりとか、[BR]入植者を添えてか。</String>
+    <String>連邦の資金を加盟惑星に配る[BR]委員会。少しずつ配るか、[BR]潤沢に配るか、それとも[BR]入植者も一緒に送るか。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_MemberWorldGrantsCommission_FlavorText</Label>
@@ -1062,7 +1062,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_MemberWorldGrantsCommission_Grand_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]助成金と入植者[/COLOR][BR]クレジットを惜しみなく注ぎ込み、[BR]それで買えるものを築く入植者も送る。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]助成金と入植者[/COLOR][BR]クレジットを惜しみなく注ぎ込み、[BR]その資金で建設に当たる入植者も送る。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederationEnvoyCorps_DisplayName</Label>
@@ -1082,7 +1082,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederationEnvoyCorps_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]職業外交団[/COLOR][BR]職業外交官を雇い、[BR]その給与を加盟惑星の帳簿から支払う。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]職業外交団[/COLOR][BR]職業外交官を雇い、[BR]その給与は加盟惑星の負担とする。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederationEnvoyCorps_B_Label</Label>
@@ -1098,7 +1098,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederationEnvoyCorps_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]大使の持ち回り[/COLOR][BR]全惑星が交代で大使の席に就き、[BR]名声を分かち合う。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]大使の持ち回り[/COLOR][BR]各惑星が持ち回りで大使を出し、[BR]名声を分かち合う。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_TreatyTransparencyAct_DisplayName</Label>
@@ -1110,7 +1110,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_TreatyTransparencyAct_FlavorText</Label>
-    <String>「どの条約にも文書が二つある。公の場で署名される[BR]ものと、その後でひそかに頭文字が記されるものだ」</String>
+    <String>「どの条約にも文書が2つある。公の場で署名する[BR]ものと、その後で仮署名するものだ」</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_TreatyTransparencyAct_A_Label</Label>
@@ -1118,7 +1118,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_TreatyTransparencyAct_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]全文公開[/COLOR][BR]あらゆる条約を全文公開し、[BR]自らの名で交わされた約束を[BR]市民に読ませる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]全文公開[/COLOR][BR]あらゆる条約を全文公開し、[BR]市民の名の下に何が約束されたかを[BR]市民自身が読めるようにする。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_TreatyTransparencyAct_B_Label</Label>
@@ -1126,7 +1126,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_TreatyTransparencyAct_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]非公開の付属書[/COLOR][BR]秘密のページは封印したままにし、[BR]条約相手にこちらの慎重さを信頼させる。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]非公開の付属書[/COLOR][BR]機密部分は封印したままにし、[BR]秘密を守ることで条約相手の信頼を得る。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_TreatyTransparencyAct_Compromise_Label</Label>
@@ -1134,7 +1134,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_TreatyTransparencyAct_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]要約版[/COLOR][BR]当たり障りのない部分だけを公開し、[BR]透明性の役目は要約に任せる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]要約版[/COLOR][BR]当たり障りのない部分だけを公開し、[BR]要約で透明性を確保したことにする。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]と[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_ColonialCharterReview_DisplayName</Label>
@@ -1142,7 +1142,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_ColonialCharterReview_Description</Label>
-    <String>建国時の特許状の見直し。中央の[BR]締めつけを緩めるか、拳を固く[BR]握るか。</String>
+    <String>設立時の特許状を見直す。[BR]中央の締めつけを緩めるか、[BR]さらに強めるか。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_ColonialCharterReview_FlavorText</Label>
@@ -1154,7 +1154,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_ColonialCharterReview_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]特許状の緩和[/COLOR][BR]加盟惑星にゆとりを与え、[BR]その隙間を地元の企業に埋めさせる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]特許状の緩和[/COLOR][BR]加盟惑星の裁量を広げ、[BR]地元企業の活躍に任せる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_ColonialCharterReview_B_Label</Label>
@@ -1162,7 +1162,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_ColonialCharterReview_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]特許状の厳格化[/COLOR][BR]規則を締めつけて中央の統制を保つ。[BR]コロニーが不平をこぼそうとも。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]特許状の厳格化[/COLOR][BR]規則を厳しくして中央の統制を保つ。[BR]コロニーが不平をこぼそうとも。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_ColonialCharterReview_Compromise_Label</Label>
@@ -1190,7 +1190,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_InterworldArbitrationBoard_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]拘束力のある仲裁[/COLOR][BR]拘束力のある委員会で争いを終わらせ、[BR]裁定がどう下ろうと受け入れる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]拘束力のある仲裁[/COLOR][BR]評議会の仲裁で争いを終わらせ、[BR]どんな裁定が下っても受け入れる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_InterworldArbitrationBoard_B_Label</Label>
@@ -1211,23 +1211,23 @@
   <!-- Batch 4 of new-bill authoring: bills 41-50 (final batch; spicy rows per the approved table). -->
   <StringTable>
     <Label>SenateBill_MonumentToTheFounders_DisplayName</Label>
-    <String>建国者記念碑</String>
+    <String>創設者モニュメント</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_MonumentToTheFounders_Description</Label>
-    <String>連邦の建国者たちを、銀河が無視[BR]できない何かに刻み込む提案。[BR]あるいは、その思いをもっと[BR]手ごろに済ませる案。</String>
+    <String>銀河中の目を引くモニュメントに[BR]連邦の創設者たちの姿を刻む案。[BR]あるいは、もっと安上がりな[BR]方法で敬意を表す案。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_MonumentToTheFounders_FlavorText</Label>
-    <String>「偉大な文明は記念碑を建てる。支払い能力のある[BR]文明は銘板を建てる」</String>
+    <String>「偉大な文明はモニュメントを建てる。[BR]財政が健全な文明は銘板を掲げる」</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_MonumentToTheFounders_A_Label</Label>
-    <String>記念碑の建立</String>
+    <String>モニュメント建立</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_MonumentToTheFounders_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]記念碑の建立[/COLOR][BR]銀河が無視できない姿で建国者を刻む。[BR]請求額がいくらになろうとも。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]モニュメント建立[/COLOR][BR]銀河中の目を引くモニュメントに[BR]創設者たちの姿を刻む。[BR]請求額がいくらになろうとも。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_MonumentToTheFounders_B_Label</Label>
@@ -1235,15 +1235,15 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_MonumentToTheFounders_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]ささやかな銘板[/COLOR][BR]銘板を掲げるだけにとどめ、[BR]野心にかかる費用を国庫から省く。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]ささやかな銘板[/COLOR][BR]銘板を掲げるだけにとどめ、[BR]壮大な計画に伴う出費を抑える。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_MonumentToTheFounders_Compromise_Label</Label>
-    <String>建国者記念日</String>
+    <String>創設者記念日</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_MonumentToTheFounders_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]建国者記念日[/COLOR][BR]記念碑の代わりに記念日を定め、[BR]より少ない費用で思いを遠くまで届ける。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]創設者記念日[/COLOR][BR]モニュメントの代わりに記念日を定め、[BR]より少ない費用で思いを遠くまで届ける。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_OrbitalHabitatSubsidies_DisplayName</Label>
@@ -1251,7 +1251,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_OrbitalHabitatSubsidies_Description</Label>
-    <String>連邦の次世代がどこに住むべきか[BR]を定める法案。首都の空か、[BR]古くからの街並みか。</String>
+    <String>連邦の次世代の住まいを決める[BR]法案。首都の上空か、[BR]古くからの市街地か。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_OrbitalHabitatSubsidies_FlavorText</Label>
@@ -1279,7 +1279,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_OrbitalHabitatSubsidies_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]区画規制の改革[/COLOR][BR]区画規制を書き換え、[BR]誰も読まない条例に重労働を任せる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]区画規制の改革[/COLOR][BR]区画規制を書き換え、[BR]あとは誰も読まない条例の力で[BR]難題を片づける。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalShipworksCompact_DisplayName</Label>
@@ -1287,7 +1287,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalShipworksCompact_Description</Label>
-    <String>連邦がどこで艦隊を建造するかを[BR]定める協定。あらゆる場所で少し[BR]ずつか、一か所で大量にか。</String>
+    <String>連邦がどこで艦隊を建造するかを[BR]定める協定。あらゆる場所で[BR]少しずつか、一か所で大量にか。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_FederalShipworksCompact_FlavorText</Label>
@@ -1343,7 +1343,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_NonAlignedOutreachFund_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]通商使節団[/COLOR][BR]詩人の代わりに契約書を送り、[BR]収支報告に語らせる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]通商使節団[/COLOR][BR]詩人の代わりに契約書を送り、[BR]貸借対照表に語らせる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_NonAlignedOutreachFund_Compromise_Label</Label>
@@ -1355,11 +1355,11 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticCourtFunding_DisplayName</Label>
-    <String>銀河法廷資金法</String>
+    <String>銀河裁判所資金法</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticCourtFunding_Description</Label>
-    <String>銀河法廷に関する法案。資金を[BR]出してその裁きに従うか、[BR]席を立って自らの判断を貫くか。</String>
+    <String>銀河裁判所に関する法案。[BR]資金を出してその裁きに従うか、[BR]席を立って自らの判断を貫くか。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticCourtFunding_FlavorText</Label>
@@ -1367,19 +1367,19 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticCourtFunding_A_Label</Label>
-    <String>法廷への出資</String>
+    <String>裁判所への出資</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticCourtFunding_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]法廷への出資[/COLOR][BR]銀河法廷に席を買い、連邦の地位を高める。[BR]主権がいくら削られようとも。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]裁判所への出資[/COLOR][BR]銀河裁判所の席を金で買い、[BR]連邦の地位を高める。[BR]主権がいくら削られようとも。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticCourtFunding_B_Label</Label>
-    <String>法廷のボイコット</String>
+    <String>裁判所のボイコット</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticCourtFunding_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]法廷のボイコット[/COLOR][BR]席を立ち、連邦のことは連邦で決める。[BR]傍聴席がどう反応しようとも。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]裁判所のボイコット[/COLOR][BR]席を立ち、連邦のことは連邦で決める。[BR]傍聴席がどう反応しようとも。[BR][HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticCourtFunding_Compromise_Label</Label>
@@ -1387,7 +1387,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_GalacticCourtFunding_Compromise_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]意見書の提出のみ[/COLOR][BR]義務を負わずに意見だけを提出し、[BR]その姿勢に語らせる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]意見書の提出のみ[/COLOR][BR]義務は負わず、意見書の提出だけで[BR]連邦の姿勢を示す。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]と[HS=HS_Militarists][PARTYNAME=Party_Militarists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_RapidReliefFlotilla_DisplayName</Label>
@@ -1399,7 +1399,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_RapidReliefFlotilla_FlavorText</Label>
-    <String>「思いやりが届く速さは、それが計上された予算項目の[BR]速さで決まる」</String>
+    <String>「思いやりが届く速さは、どの予算項目に[BR]計上されるかで決まる」</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_RapidReliefFlotilla_A_Label</Label>
@@ -1443,7 +1443,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_PandemicProtocolsAct_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]検疫権限[/COLOR][BR]命令ひとつで境界を閉じられるよう備え、[BR]その訓練で失う商取引は受け入れる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]検疫権限[/COLOR][BR]命令ひとつで境界を閉じられるよう備え、[BR]訓練に伴う通商上の損失は受け入れる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_PandemicProtocolsAct_B_Label</Label>
@@ -1467,19 +1467,19 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_PrecursorSitesTrust_Description</Label>
-    <String>誰よりも古い遺跡を管理する信託。[BR]公共の遺産か、私的な権利か。</String>
+    <String>どの文明よりも古い遺跡を管理する[BR]信託。公共の遺産とするか、[BR]私有を認めるか。</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_PrecursorSitesTrust_FlavorText</Label>
-    <String>「プリカーサーは遺言を残さなかった。遺産の検認は[BR]もう一万年も続いている」</String>
+    <String>「プリカーサーは遺言を残さなかった。相続手続きは[BR]もう1万年も続いている」</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_PrecursorSitesTrust_A_Label</Label>
-    <String>発掘現場の国有化</String>
+    <String>発掘現場の公有化</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_PrecursorSitesTrust_A_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]発掘現場の国有化[/COLOR][BR]プリカーサーの遺跡を国家のものとし、[BR]古代人が遺したものを全研究所に学ばせる。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]発掘現場の公有化[/COLOR][BR]プリカーサーの遺跡を連邦の所有とし、[BR]すべての研究所が古代の遺物を[BR]研究できるようにする。[BR][HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が支持、[HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_PrecursorSitesTrust_B_Label</Label>
@@ -1519,11 +1519,11 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_DeepVoidExpedition_B_Label</Label>
-    <String>探査機の群れ</String>
+    <String>探査船の群れ</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_DeepVoidExpedition_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]探査機の群れ[/COLOR][BR]代わりに探査機を送り出す。[BR]栄光を求めれば3倍かかることも、[BR]忍耐があれば成し遂げられる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]探査船の群れ[/COLOR][BR]代わりに探査船を送り出す。[BR]栄光を求めれば3倍の費用がかかる[BR]仕事も、忍耐があれば達成できる。[BR][HS=HS_Industrialists][PARTYNAME=Party_Industrialists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_DeepVoidExpedition_Compromise_Label</Label>
@@ -1559,7 +1559,7 @@
   </StringTable>
   <StringTable>
     <Label>SenateBill_CapitalRelocationDebate_B_Details</Label>
-    <String>[COLOR=UIDefaultHighlight]首都の維持[/COLOR][BR]首都は建国者たちが定めた場所に残し、議場の[BR]主導権は伝統に委ねる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
+    <String>[COLOR=UIDefaultHighlight]首都の維持[/COLOR][BR]首都は創設者たちが定めた場所に残し、議場の[BR]主導権は伝統に委ねる。[BR][HS=HS_Traditionalists][PARTYNAME=Party_Traditionalists][/HS]が支持、[HS=HS_Progressives][PARTYNAME=Party_Progressives][/HS]が反発。[BR]</String>
   </StringTable>
   <StringTable>
     <Label>SenateBill_CapitalRelocationDebate_Compromise_Label</Label>

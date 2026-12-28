@@ -19,7 +19,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$ModVersion = '2026.12.14'
+$ModVersion = '2026.12.28'
 $GameDirName = 'Galactic Civilizations IV'
 $GameExe = 'GalCiv4.exe'
 $PackageDir = $PSScriptRoot
@@ -173,7 +173,7 @@ if (-not $Uninstall) {
     [IO.File]::WriteAllText($installedFile, "v$ModVersion`r`n$(Get-Date -Format 'yyyy-MM-dd HH:mm')`r`n", (New-Object Text.UTF8Encoding $false))
     Say ''
     Say "導入が終わりました（v$ModVersion）。ゲームを起動してください。" 'Green'
-    Say 'タイトル画面のバージョン表示に「日本語化MOD v…」と出ていれば反映されています。'
+    Say 'タイトル画面の下にある旗のアイコンにカーソルを合わせ、「日本語化MOD v…」と出れば反映されています。'
     Say '文明や艦船の名前などは、新しく始めたゲームにだけ反映されます。'
 } else {
     if (-not (Test-Path -LiteralPath $originalDir)) {
